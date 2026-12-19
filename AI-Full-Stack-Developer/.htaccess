@@ -1,0 +1,19 @@
+# Jangan biarkan file rahasia dibuka lewat browser
+<FilesMatch "^(\.env|.*\.(sql|bak|log|md))$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
+
+# Halaman pesan error milik sendiri (menggantikan halaman bawaan Apache)
+ErrorDocument 400 /error.php
+ErrorDocument 403 /error.php
+ErrorDocument 404 /error.php
+ErrorDocument 405 /error.php
+ErrorDocument 500 /error.php
+ErrorDocument 503 /error.php
+
+# Direktori server-side tidak boleh diakses langsung melalui browser.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(config|includes)/ - [F,L]
+</IfModule>

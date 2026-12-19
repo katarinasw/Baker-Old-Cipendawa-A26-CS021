@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu dan Stok Live | Baker Old Cipendawa</title>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
+    <div class="container">
+      <span class="navbar-brand brand">Baker Old Cipendawa</span>
+      <a id="linkSite" class="btn btn-outline-brand btn-sm" href="#">Ke website pemesanan</a>
+    </div>
+  </nav>
+
+  <header class="hero py-5">
+    <div class="container">
+      <h1 class="display-6 fw-bold">Menu dan stok roti hari ini</h1>
+      <p class="lead mb-0">Data diambil langsung dari aplikasi toko lewat REST API, diperbarui otomatis tiap 30 detik.</p>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <div class="row g-2 align-items-center mb-3">
+      <div class="col-12 col-md-5">
+        <input id="search" type="search" class="form-control" placeholder="Cari rasa roti..." aria-label="Cari rasa roti">
+      </div>
+      <div class="col-12 col-md-7 d-flex flex-wrap gap-2 justify-md-end">
+        <div id="filters" class="btn-group" role="group" aria-label="Filter stok">
+          <button type="button" class="btn btn-outline-brand active" data-filter="semua">Semua</button>
+          <button type="button" class="btn btn-outline-brand" data-filter="tersedia">Tersedia</button>
+          <button type="button" class="btn btn-outline-brand" data-filter="menipis">Menipis</button>
+          <button type="button" class="btn btn-outline-brand" data-filter="habis">Habis</button>
+        </div>
+        <button id="refresh" type="button" class="btn btn-brand">Muat ulang</button>
+      </div>
+    </div>
+
+    <div id="alert" class="alert alert-danger d-none" role="alert"></div>
+    <div id="loading" class="text-center py-5">
+      <div class="spinner-border text-secondary" role="status"><span class="visually-hidden">Memuat...</span></div>
+      <p class="mt-2 text-secondary">Memuat menu...</p>
+    </div>
+    <div id="grid" class="row g-3"></div>
+    <p id="empty" class="text-center text-secondary py-5 d-none">Tidak ada roti yang cocok dengan pencarian atau filter ini.</p>
+    <p id="updated" class="small text-secondary mt-3"></p>
+  </main>
+
+  <div class="modal fade" id="detail" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="detailTitle"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body" id="detailBody"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Tutup</button>
+          <a id="detailOrder" class="btn btn-brand" href="#">Pesan di website</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

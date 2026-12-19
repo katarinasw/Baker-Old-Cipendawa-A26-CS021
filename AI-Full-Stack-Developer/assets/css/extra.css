@@ -1,0 +1,219 @@
+/* Tambahan minggu 3: tanda "memproses", halaman admin baru */
+@keyframes spin{to{transform:rotate(360deg)}}
+button.loading,.btn.loading{opacity:.75;cursor:wait}
+button.loading::after{content:"";display:inline-block;width:12px;height:12px;margin-left:8px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite;vertical-align:-2px}
+.sale-table input{margin:0;width:96px;min-height:40px}
+.mini{display:flex;gap:6px;align-items:center}.mini input{width:96px;min-height:36px;margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.tabs a{padding:8px 14px;border:1px solid var(--line);border-radius:99px;background:#fff;text-decoration:none}
+.tabs a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.low{color:#8F2D22;font-weight:700}
+.guide h2{font-size:20px;margin:0 0 8px}.guide ol{padding-left:20px;line-height:1.8;margin:0}
+.chatbot-toggle {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 58px;
+    height: 58px;
+    border: none;
+    border-radius: 50%;
+    background: #a94d1b;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
+}
+
+.chatbot-toggle:hover {
+    transform: scale(1.08);
+}
+
+.chatbot-box {
+    position: fixed;
+    right: 24px;
+    bottom: 95px;
+    width: 350px;
+    height: 470px;
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fffaf1;
+    border: 1px solid #eadcc7;
+    border-radius: 16px;
+    z-index: 9998;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
+}
+
+.chatbot-box.active {
+    display: flex;
+}
+
+.chatbot-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 17px;
+    background: #a94d1b;
+    color: #fff;
+}
+
+.chatbot-header strong,
+.chatbot-header small {
+    display: block;
+}
+
+.chatbot-header small {
+    margin-top: 4px;
+    font-size: 11px;
+    opacity: 0.85;
+}
+
+.chatbot-close {
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.chatbot-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.bot-message,
+.user-message {
+    max-width: 82%;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    font-size: 13px;
+    line-height: 1.5;
+    border-radius: 12px;
+}
+
+.bot-message {
+    margin-right: auto;
+    background: #f1dfba;
+    color: #3e2b20;
+}
+
+.user-message {
+    margin-left: auto;
+    background: #a94d1b;
+    color: #fff;
+}
+
+.chatbot-input {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    background: #fff;
+    border-top: 1px solid #eadcc7;
+}
+
+.chatbot-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #d9c9b2;
+    border-radius: 8px;
+    outline: none;
+}
+
+.chatbot-input button {
+    padding: 0 13px;
+    border: none;
+    border-radius: 8px;
+    background: #a94d1b;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Pesan bot: hormati baris baru (daftar rekomendasi) */
+.bot-message { white-space: pre-line; }
+
+.chatbot-suggestions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 4px 0 10px;
+}
+
+.chatbot-suggestions button {
+    padding: 6px 10px;
+    border: 1px solid #d9c9b2;
+    border-radius: 999px;
+    background: #fff;
+    color: #a94d1b;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.chatbot-suggestions button:hover {
+    background: #f1dfba;
+}
+
+.chatbot-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.chatbot-card {
+    display: block;
+    padding: 9px 11px;
+    border: 1px solid #eadcc7;
+    border-left: 4px solid #a94d1b;
+    border-radius: 10px;
+    background: #fff;
+    color: #3e2b20;
+    font-size: 12px;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.chatbot-card strong,
+.chatbot-card span,
+.chatbot-card em {
+    display: block;
+}
+
+.chatbot-card strong { font-size: 13px; }
+.chatbot-card span { color: #6b5545; }
+.chatbot-card em { margin-top: 3px; color: #a94d1b; font-style: normal; font-weight: 600; }
+.chatbot-card:hover { background: #fff8ec; }
+
+@media (max-width: 480px) {
+    .chatbot-toggle {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    .chatbot-box {
+        right: 12px;
+        bottom: 85px;
+        left: 12px;
+        width: auto;
+        height: 65vh;
+    }
+}
+/* Keranjang di halaman Menu: tombol kurangi / tambah / hapus */
+.cart-line{padding:10px 0;border-bottom:1px solid var(--line)}
+.cart-name{display:flex;flex-direction:column;gap:2px;margin-bottom:8px}
+.cart-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cart-ctl form{margin:0}
+.qbtn{width:40px;height:40px;border:1px solid #8C7461;border-radius:8px;background:#fff;font-size:20px;line-height:1;cursor:pointer;color:var(--ink)}
+.qbtn.plus{background:var(--acc);color:#fff;border:0}
+.qbtn:disabled{opacity:.4;cursor:not-allowed}
+.qnum{min-width:28px;text-align:center;font-weight:700}
+.cart-ctl .btn.sm{margin-left:auto}
+.aside .total{margin-top:12px}
+
+/* Galeri foto roti di halaman rasa */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.gallery a{display:block;border-radius:14px;overflow:hidden;background:var(--sand);aspect-ratio:1}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.gallery a:hover img{transform:scale(1.06)}

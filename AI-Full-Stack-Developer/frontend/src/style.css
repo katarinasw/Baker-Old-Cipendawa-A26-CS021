@@ -1,0 +1,14 @@
+:root { --brand: #9a4318; --brand-dark: #7d3512; }
+body { background: #faf3e8; color: #2b1d14; }
+.brand { font-family: Georgia, 'Times New Roman', serif; color: var(--brand); font-weight: 700; }
+.hero { background: linear-gradient(135deg, #f3dfc0, #faf3e8); border-bottom: 1px solid #ead9bd; }
+.btn-brand { --bs-btn-bg: var(--brand); --bs-btn-border-color: var(--brand); --bs-btn-color: #fff;
+  --bs-btn-hover-bg: var(--brand-dark); --bs-btn-hover-border-color: var(--brand-dark); --bs-btn-hover-color: #fff;
+  --bs-btn-disabled-bg: var(--brand); --bs-btn-disabled-border-color: var(--brand); --bs-btn-disabled-color: #fff; }
+.btn-outline-brand { --bs-btn-color: var(--brand); --bs-btn-border-color: var(--brand);
+  --bs-btn-hover-bg: var(--brand); --bs-btn-hover-border-color: var(--brand); --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--brand); --bs-btn-active-border-color: var(--brand); --bs-btn-active-color: #fff; }
+.ph { height: 160px; overflow: hidden; border-radius: .375rem .375rem 0 0; }
+.ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.modal-body .ph { height: 200px; border-radius: .375rem; }
+@media (min-width: 768px) { .justify-md-end { justify-content: flex-end; } }

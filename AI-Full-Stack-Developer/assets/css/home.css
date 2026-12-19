@@ -1,0 +1,110 @@
+/* ==========================================================================
+   Header bertingkat + hero beranda (Baker Old Cipendawa)
+   Warna merek diambil dari logo: kuning #F8E54B dan cokelat #5A4636.
+   ========================================================================== */
+:root{--brand-yellow:#F8E54B;--brand-brown:#5A4636;--deep:#3A2216;--deep-2:#2A180E}
+
+/* ---------- Header (semua halaman pelanggan) ---------- */
+.site-head{color:#fff;font-family:'DM Sans',sans-serif}
+.site-head a{color:inherit;text-decoration:none}
+.site-head.solid{background:linear-gradient(180deg,var(--deep),var(--deep-2))}
+.site-head.on-hero{background:transparent}
+
+/* bilah pengumuman */
+.announce{display:flex;align-items:center;gap:14px;padding:9px 16px 9px 10px;background:var(--brand-yellow);color:var(--deep);font-size:14px}
+.announce .tag{flex:none;background:var(--deep);color:var(--brand-yellow);font-weight:700;border-radius:99px;padding:7px 16px}
+.announce p{flex:1;margin:0;font-weight:500;line-height:1.35}
+.announce .more{flex:none;background:var(--deep);color:#fff!important;font-weight:700;font-size:12px;border-radius:99px;padding:6px 14px}
+.announce .more:hover{filter:brightness(1.25)}
+.announce .x{flex:none;background:none;border:0;color:var(--deep);font-size:26px;line-height:1;cursor:pointer;padding:0 4px}
+.no-ann .announce{display:none}
+
+/* tautan kecil */
+.utility{display:flex;justify-content:space-between;gap:16px;padding:14px 48px 0;font-size:12.5px;font-weight:700;letter-spacing:.01em}
+.utility div{display:flex;gap:16px;flex-wrap:wrap}
+.utility a{opacity:.88}.utility a:hover{opacity:1;text-decoration:underline}
+
+/* menu utama */
+.site-head .top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:14px 48px 18px;border:0;background:none}
+.site-head .brand{display:flex;align-items:center;gap:12px;font-family:'DM Sans',sans-serif;font-size:inherit}
+.site-head .brand img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 2px rgba(248,229,75,.55),0 6px 16px rgba(0,0,0,.35)}
+.site-head .brand span{display:flex;flex-direction:column;line-height:1.05}
+.site-head .brand strong{font-size:19px;font-weight:700;letter-spacing:.02em}
+.site-head .brand small{font-size:11px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;opacity:.85;margin-top:3px}
+.site-head .top nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:700}
+.site-head .top nav .links{display:flex;align-items:center;gap:30px}
+.site-head .top nav a:not(.btn){position:relative;padding:6px 0;opacity:.92}
+.site-head .top nav a:not(.btn)::after{background:var(--brand-yellow);bottom:0}
+.site-head .top nav a.on,.site-head .top nav a:not(.btn):hover{opacity:1}
+.site-head .top nav a.on::after{width:100%}
+.site-head .top nav .btn{min-height:38px;padding:0 18px;border-radius:99px;background:var(--brand-yellow);color:var(--deep);font-size:14px}
+.site-head .top nav .btn:hover{box-shadow:0 6px 16px rgba(248,229,75,.35)}
+
+/* ---------- Hero beranda ---------- */
+.hx-shell{position:relative;margin:10px 10px 0;border-radius:28px;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(ellipse 52% 70% at 78% 52%,rgba(248,229,75,.26),transparent 70%),
+    radial-gradient(ellipse 40% 50% at 8% 100%,rgba(169,77,27,.35),transparent 70%),
+    linear-gradient(135deg,#4d2e1b 0%,var(--deep) 55%,var(--deep-2) 100%)}
+.hx-shell::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;
+  background-image:radial-gradient(#fff 1px,transparent 1.2px);background-size:22px 22px}
+.hx-shell>*{position:relative}
+
+.hx-body{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:24px;min-height:830px;padding:36px 72px 450px}
+.hx-copy h1{margin:0 0 20px;font:500 clamp(40px,5.4vw,70px)/1.08 'DM Sans',sans-serif;letter-spacing:-.015em;text-wrap:balance}
+.hx-copy p{margin:0;max-width:30em;font-size:clamp(16px,1.5vw,20px);line-height:1.55;color:rgba(255,255,255,.9)}
+
+.hx-art{position:relative;justify-self:center;width:min(100%,400px);aspect-ratio:1}
+.hx-logo{display:block;width:100%;height:100%;border-radius:50%;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 8px rgba(255,255,255,.08)}
+.hx-bubble{position:absolute;display:block;width:27%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:4px solid #fff;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.4);animation:floaty 5s ease-in-out infinite}
+.hx-bubble img,.hx-bubble svg{width:100%;height:100%;object-fit:cover;display:block}
+.hx-bubble:hover{filter:brightness(1.08)}
+.hx-bubble.b1{left:-13%;top:6%}
+.hx-bubble.b2{right:-12%;top:-4%;width:24%;animation-delay:-1.6s}
+.hx-bubble.b3{left:4%;bottom:-6%;width:25%;animation-delay:-3.1s}
+
+.hx-cta{position:absolute;right:40px;bottom:360px;display:inline-flex;align-items:center;gap:10px;min-height:40px;padding: 14px;border-radius:10px;
+  background:var(--brand-yellow);color:var(--deep)!important;font:700 15px 'DM Sans',sans-serif;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .15s ease,box-shadow .15s ease}
+.hx-cta:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.45)}
+
+/* kartu info yang menempel di bawah hero */
+.hx-quick{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr) auto;align-items:center;gap:8px 28px;
+  max-width:1040px;margin:-62px auto 0;padding:22px 30px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 40px rgba(58,34,22,.16)}
+.hx-quick div{display:flex;flex-direction:column;gap:2px;padding-right:12px;border-right:1px solid var(--line)}
+.hx-quick strong{font:700 22px 'Fraunces',serif;color:var(--deep)}
+.hx-quick span{font-size:13.5px;color:var(--muted)}
+
+.foot-logo{display:block;width:56px;height:56px;border-radius:50%;margin-bottom:10px}
+
+@media (prefers-reduced-motion:reduce){.hx-bubble{animation:none}}
+
+/* ---------- Tablet & HP ---------- */
+@media (max-width:980px){
+  .utility,.site-head .top{padding-left:28px;padding-right:28px}
+  .hx-body{grid-template-columns:1fr;gap:34px;padding:20px 28px 130px;min-height:0;text-align:left}
+  .hx-art{width:min(78%,340px)}
+  .hx-cta{right:auto;left:28px;bottom:62px}
+  .hx-quick{grid-template-columns:1fr 1fr;margin:-56px 20px 0;max-width:none}
+  .hx-quick div{border-right:0}
+  .hx-quick .btn{grid-column:1/-1}
+}
+@media (max-width:700px){
+  .announce{flex-wrap:wrap;gap:8px 10px;font-size:13px}
+  .announce p{flex-basis:100%;order:3}
+  .announce .x{margin-left:auto}
+  .utility{padding:12px 20px 0;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .utility::-webkit-scrollbar{display:none}
+  .utility div{flex-wrap:nowrap}
+  .site-head .top{padding:12px 20px 14px;gap:10px}
+  .site-head .brand img{width:44px;height:44px}
+  .site-head .brand strong{font-size:17px}
+  .site-head .top nav{display:contents}                      /* tautan & tombol keranjang jadi anak langsung .top */
+  .site-head .top nav .links{order:3;flex-basis:100%;gap:20px;overflow-x:auto;white-space:nowrap;font-size:14px;padding-bottom:2px;scrollbar-width:none}
+  .site-head .top nav .btn{order:2;margin-left:auto}
+  .hx-shell{margin:6px 6px 0;border-radius:22px}
+  .hx-body{padding:16px 22px 132px}
+  .hx-bubble.b1{left:-6%}.hx-bubble.b2{right:-5%}.hx-bubble.b3{left:2%}
+  .hx-cta{left:22px;right:22px;justify-content:center}
+  .hx-quick{margin:-60px 14px 0;padding:18px 20px}
+}
+@media print{.site-head,.hx-cta,.hx-bubble{display:none!important}.hx-shell{background:none;color:#000}}

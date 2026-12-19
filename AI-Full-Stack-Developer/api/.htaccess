@@ -1,0 +1,4 @@
+# Agar alamat /api/v1/flavors bisa dipakai tanpa menulis index.php
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^v1/(.*)$ v1/index.php [QSA,L]

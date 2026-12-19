@@ -1,0 +1,7 @@
+.DS_Store
+*.bak
+.env
+frontend/.env
+logs/*.log
+# Konfigurasi lokal berisi kredensial; jangan commit.
+config/config.php
