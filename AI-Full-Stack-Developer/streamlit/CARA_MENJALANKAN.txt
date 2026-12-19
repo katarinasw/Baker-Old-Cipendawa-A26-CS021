@@ -1,0 +1,12 @@
+Dashboard Streamlit Baker Old (tampil di Admin > Analitik Stok).
+
+1. Buka folder "streamlit" ini di VS Code, lalu buka Terminal.
+2. Pasang kebutuhan (cukup sekali):
+       pip install -r requirements.txt
+3. Jalankan:
+       streamlit run app.py
+4. Biarkan terminal tetap terbuka, lalu buka website > masuk sebagai admin > menu "Analitik Stok".
+
+Streamlit berjalan di http://localhost:8501 (port ini terpisah dari server PHP).
+Kalau mau mengganti alamatnya, tambahkan baris ini di config/config.php:
+       define('STREAMLIT_URL', 'http://localhost:8501');

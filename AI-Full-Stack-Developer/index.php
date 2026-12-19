@@ -2,6 +2,7 @@
 require __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'Beranda';
 $homeHero = true;   // header menumpuk di atas hero (lihat partials/header.php)
+$currentUser = user(); // Mengambil informasi role pengguna yang sedang login.
 $flavors = db()->query('SELECT * FROM flavors WHERE is_active = 1 ORDER BY id')->fetchAll();
 require __DIR__ . '/partials/header.php';
 ?>
@@ -67,7 +68,7 @@ $inStock  = count(array_filter($flavors, fn($f) => (int)$f['stock'] > 0));
       <article class="card pc">
         <div class="thumb"><?= flavor_img($f) ?></div>
         <span class="pill">Rasa <?= e($f['name']) ?></span>
-        <h3><a href="<?= url('rasa.php?id='.$f['id']) ?>">Roti <?= e($f['name']) ?></a></h3>
+        <h3><a href="<?= url('rasa.php?id=' . $f['id']) ?>">Roti <?= e($f['name']) ?></a></h3>
         <p class="muted"><?= rupiah($f['price']) ?> · Stok <?= (int)$f['stock'] ?></p>
         <form method="post" action="<?= url('cart.php') ?>"><?= csrf_field() ?>
           <input type="hidden" name="action" value="add"><input type="hidden" name="id" value="<?= (int)$f['id'] ?>"><input type="hidden" name="qty" value="1">
@@ -123,7 +124,13 @@ $inStock  = count(array_filter($flavors, fn($f) => (int)$f['stock'] > 0));
   💬
 </button>
 
-<div id="chatbot-box" class="chatbot-box">
+<div
+  id="chatbot-box"
+  class="chatbot-box"
+  data-user-role="<?= e($currentUser['role'] ?? 'guest') ?>"
+  data-whatsapp-bot-url="<?= e(defined('WHATSAPP_BOT_URL') ? WHATSAPP_BOT_URL : '') ?>"
+  data-telegram-bot-url="<?= e(defined('TELEGRAM_BOT_URL') ? TELEGRAM_BOT_URL : '') ?>"
+>
   <div class="chatbot-header">
     <div>
       <strong>BakerBot</strong>
@@ -135,12 +142,17 @@ $inStock  = count(array_filter($flavors, fn($f) => (int)$f['stock'] > 0));
     </button>
   </div>
 
+  <!-- Area percakapan: pesan dan blok kanal berada dalam area scroll -->
   <div id="chatbot-messages" class="chatbot-messages">
     <div class="bot-message">
       Halo! 👋 Saya BakerBot. Ceritakan roti seperti apa yang kamu suka (manis, gurih, budget, atau untuk siapa), nanti saya rekomendasikan yang paling cocok. 🍞
     </div>
+
+    <!-- Wadah kanal selalu menjadi elemen paling akhir di area percakapan -->
+    <div id="chatbot-channels" class="chatbot-channels"></div>
   </div>
 
+  <!-- Input tetap berada di luar area percakapan -->
   <div class="chatbot-input">
     <input
       type="text"

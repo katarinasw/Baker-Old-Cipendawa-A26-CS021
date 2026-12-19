@@ -9,6 +9,8 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
 .tabs a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .low{color:#8F2D22;font-weight:700}
 .guide h2{font-size:20px;margin:0 0 8px}.guide ol{padding-left:20px;line-height:1.8;margin:0}
+
+/* Tombol pembuka chatbot */
 .chatbot-toggle {
     position: fixed;
     right: 24px;
@@ -29,6 +31,7 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
     transform: scale(1.08);
 }
 
+/* Kotak utama chatbot */
 .chatbot-box {
     position: fixed;
     right: 24px;
@@ -49,8 +52,10 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
     display: flex;
 }
 
+/* Header chatbot tetap di atas */
 .chatbot-header {
     display: flex;
+    flex: 0 0 auto;
     align-items: center;
     justify-content: space-between;
     padding: 15px 17px;
@@ -77,12 +82,18 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
     cursor: pointer;
 }
 
+/* Area percakapan: pesan dan kanal bisa di-scroll bersama */
 .chatbot-messages {
-    flex: 1;
+    flex: 1 1 auto;
+    min-height: 0;
     padding: 15px;
+    overflow-x: hidden;
     overflow-y: auto;
+    overscroll-behavior: contain;
+    scroll-behavior: smooth;
 }
 
+/* Tampilan pesan bot dan pengguna */
 .bot-message,
 .user-message {
     max-width: 82%;
@@ -105,8 +116,10 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
     color: #fff;
 }
 
+/* Kolom input tetap di bagian bawah chatbot */
 .chatbot-input {
     display: flex;
+    flex: 0 0 auto;
     gap: 8px;
     padding: 10px;
     background: #fff;
@@ -134,11 +147,12 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
 /* Pesan bot: hormati baris baru (daftar rekomendasi) */
 .bot-message { white-space: pre-line; }
 
+/* Saran pertanyaan cepat */
 .chatbot-suggestions {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin: 4px 0 10px;
+    margin: 4px 0 12px;
 }
 
 .chatbot-suggestions button {
@@ -155,6 +169,7 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
     background: #f1dfba;
 }
 
+/* Kartu rekomendasi roti */
 .chatbot-cards {
     display: flex;
     flex-direction: column;
@@ -183,9 +198,143 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
 
 .chatbot-card strong { font-size: 13px; }
 .chatbot-card span { color: #6b5545; }
-.chatbot-card em { margin-top: 3px; color: #a94d1b; font-style: normal; font-weight: 600; }
+.chatbot-card em {
+    margin-top: 3px;
+    color: #a94d1b;
+    font-style: normal;
+    font-weight: 600;
+}
 .chatbot-card:hover { background: #fff8ec; }
 
+/* Blok kanal WhatsApp dan Telegram di akhir percakapan */
+.chatbot-channels {
+    display: block;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #eadcc7;
+}
+
+/* Sembunyikan seluruh blok kanal jika role pengguna adalah Admin/Owner */
+.chatbot-channels[hidden] {
+    display: none !important;
+}
+
+.chatbot-channel-panel {
+    width: 100%;
+}
+
+/* Judul dan tombol sembunyikan/tampilkan */
+.chatbot-channel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.chatbot-channel-title {
+    display: block;
+    min-width: 0;
+    color: #3e2b20;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.chatbot-channel-toggle {
+    flex: 0 0 auto;
+    padding: 4px 8px;
+    border: 1px solid #d9c9b2;
+    border-radius: 999px;
+    background: #fff;
+    color: #a94d1b;
+    font-family: inherit;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.chatbot-channel-toggle:hover {
+    background: #f1dfba;
+}
+
+.chatbot-channel-content[hidden] {
+    display: none !important;
+}
+
+/* Kartu WhatsApp dan Telegram: dua kolom tanpa scroll horizontal */
+.chatbot-channel-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    overflow: visible;
+    padding: 2px 0 4px;
+}
+
+/* Ukuran tombol kanal dibuat lebih ringkas */
+.chatbot-channel-link {
+    display: flex;
+    flex: initial;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 40px;
+    padding: 7px 5px;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.chatbot-channel-link.whatsapp {
+    background: #25D366;
+}
+
+.chatbot-channel-link.telegram {
+    background: #229ED9;
+}
+
+.chatbot-channel-link:hover {
+    color: #fff;
+    filter: brightness(0.95);
+    transform: translateY(-1px);
+}
+
+.chatbot-channel-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* Ukuran logo SVG WhatsApp */
+.chatbot-channel-icon svg {
+    display: block;
+    width: 17px;
+    height: 17px;
+    fill: currentColor;
+}
+
+/* Fokus aksesibilitas tombol kanal */
+.chatbot-channel-link:focus-visible,
+.chatbot-channel-toggle:focus-visible {
+    outline: 3px solid #d9b98e;
+    outline-offset: 3px;
+}
+
+/* Tampilan chatbot pada layar kecil */
 @media (max-width: 480px) {
     .chatbot-toggle {
         right: 16px;
@@ -199,7 +348,13 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
         width: auto;
         height: 65vh;
     }
+
+    .chatbot-channel-link {
+        width: 100%;
+        min-width: 0;
+    }
 }
+
 /* Keranjang di halaman Menu: tombol kurangi / tambah / hapus */
 .cart-line{padding:10px 0;border-bottom:1px solid var(--line)}
 .cart-name{display:flex;flex-direction:column;gap:2px;margin-bottom:8px}
@@ -217,3 +372,6 @@ button.loading::after{content:"";display:inline-block;width:12px;height:12px;mar
 .gallery a{display:block;border-radius:14px;overflow:hidden;background:var(--sand);aspect-ratio:1}
 .gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
 .gallery a:hover img{transform:scale(1.06)}
+
+/* Halaman Analitik Stok (Streamlit) di admin */
+.st-frame{width:100%;height:80vh;min-height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}

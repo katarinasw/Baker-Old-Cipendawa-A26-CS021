@@ -1,6 +1,6 @@
 <?php
 $u = user(); $fl = flash();
-$menu = ['index.php'=>'Ringkasan','orders.php'=>'Pesanan Masuk','sales.php'=>'Catat Penjualan','production.php'=>'Produksi','flavors.php'=>'Rasa & Stok','recipes.php'=>'Resep','ingredients.php'=>'Bahan Baku','customers.php'=>'Pelanggan','reports.php'=>'Laporan','guide.php'=>'Panduan'];
+$menu = ['index.php'=>'Ringkasan','orders.php'=>'Pesanan Masuk','sales.php'=>'Catat Penjualan','production.php'=>'Produksi','flavors.php'=>'Rasa & Stok','recipes.php'=>'Resep','ingredients.php'=>'Bahan Baku','customers.php'=>'Pelanggan','reports.php'=>'Laporan','streamlit.php'=>'Analitik Stok','guide.php'=>'Panduan'];
 ?>
 <!doctype html>
 <html lang="id">
