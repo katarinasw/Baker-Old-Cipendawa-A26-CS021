@@ -1,4 +1,3 @@
-
 <?php
 /**
  * Shared PHP -> FastAPI chat gateway.

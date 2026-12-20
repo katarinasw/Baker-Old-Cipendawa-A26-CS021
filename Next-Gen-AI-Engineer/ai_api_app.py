@@ -7,8 +7,6 @@ from datetime import date, datetime
 import numpy as np
 import pandas as pd
 import joblib
-import chromadb
-from sentence_transformers import SentenceTransformer
 from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types as genai_types
@@ -307,6 +305,8 @@ COLLECTION = None
 GEMINI_CLIENT = None
 
 def get_rag():
+    import chromadb
+    from sentence_transformers import SentenceTransformer
     global EMBEDDING, COLLECTION
     if EMBEDDING is None:
         EMBEDDING = SentenceTransformer(EMBEDDING_MODEL_NAME)
@@ -384,6 +384,20 @@ def retrieve_history_stock(question: str, top_k: int = 5):
 
     product = detect_rag_product(question)
     target_date = detect_rag_date(question)
+    if os.getenv("STOCK_HISTORY_MODE") == "csv":
+        # The repository ships the CSV but no Chroma index.
+        if not product and not target_date:
+            return []
+        rows = HISTORY
+        if product:
+            rows = rows[rows.produk == product]
+        if target_date:
+            rows = rows[rows.tanggal == pd.Timestamp(target_date)]
+        return [
+            (f"Stok historis {r.produk}", dict(produk=r.produk,
+                tanggal=str(r.tanggal.date()), qty=int(r.qty), sumber_data=r.sumber_data))
+            for r in rows.nlargest(top_k, "tanggal").itertuples()
+        ]
     embedding_model, collection = get_rag()
     where = None
 

@@ -1,8 +1,9 @@
+import { endpoints } from './endpoints.js';
 import axios from 'axios';
 
 // Semua panggilan jaringan ke REST API PHP (api/v1) lewat satu instance Axios.
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE || 'http://127.0.0.1:8080/api/v1',
+  baseURL: endpoints(import.meta.env).apiBase,
   timeout: 8000,
   headers: { Accept: 'application/json' },
 });

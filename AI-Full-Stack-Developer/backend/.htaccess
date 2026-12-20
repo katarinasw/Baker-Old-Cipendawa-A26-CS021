@@ -15,5 +15,7 @@ ErrorDocument 503 /error.php
 # Direktori server-side tidak boleh diakses langsung melalui browser.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteRule ^api/v1(?:/.*)?$ api/v1/index.php [END,QSA]
+  RewriteRule ^uploads/.*\.php [F,NC,L]
   RewriteRule ^(config|includes)/ - [F,L]
 </IfModule>

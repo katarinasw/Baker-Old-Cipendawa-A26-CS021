@@ -1,9 +1,10 @@
+import { endpoints } from './endpoints.js';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './style.css';
 import { Modal } from 'bootstrap';
 import { getMenu, pesanError } from './api.js';
 
-const SITE = (import.meta.env.VITE_SITE_URL || 'http://127.0.0.1:8080').replace(/\/$/, '');
+const SITE = endpoints(import.meta.env).site;
 const REFRESH_MS = 30000;
 
 const $ = (id) => document.getElementById(id);
