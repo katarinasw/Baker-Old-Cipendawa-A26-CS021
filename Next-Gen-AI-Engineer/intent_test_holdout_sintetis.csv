@@ -1,0 +1,61 @@
+text,intent,sumber_data,prediksi
+Di Baker Old pilihan roti dan isiannya apa aja?,tanya_produk,Sintetis_Holdout,tanya_produk
+"Kalau mau lihat katalog produknya, bisa dari mana?",tanya_produk,Sintetis_Holdout,rekomendasi_produk
+Aku mau tahu daftar menu yang dijual toko ini.,tanya_produk,Sintetis_Holdout,tanya_produk
+Produk apa saja yang tercatat di menu Baker Old?,tanya_produk,Sintetis_Holdout,tanya_produk
+Jelaskan perbedaan item roti dan bahan isian yang tercantum.,tanya_produk,Sintetis_Holdout,tanya_produk
+Ada deskripsi untuk varian Keju?,tanya_produk,Sintetis_Holdout,tanya_produk
+Aku ingin membaca info produk Original.,tanya_produk,Sintetis_Holdout,tanya_produk
+Paperbag itu tercatat sebagai item apa di katalog?,tanya_produk,Sintetis_Holdout,tanya_produk
+Apa saja nama produk yang tercantum di daftar toko?,tanya_produk,Sintetis_Holdout,tanya_produk
+Bisakah kamu memberikan informasi menu yang tersedia?,tanya_produk,Sintetis_Holdout,tanya_produk
+Original masih ready buat dibeli sekarang?,cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+Aku mau cek apakah Keju masih tersisa.,cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+"Untuk Cokelat, apakah stok hari ini tersedia?",cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+Masih bisa mendapatkan Cream Vanilla?,cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+Apakah Paperbag sekarang kosong atau ada?,cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+"Kalau pesan Cream Coffee, stoknya masih ada?",cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+Item Pandan masih tersedia di toko?,cek_ketersediaan,Sintetis_Holdout,tanya_produk
+Berapa stok terakhir yang tercatat untuk Original?,cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+Aku ingin memastikan Cokelat belum sold out.,cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+Tolong periksa ketersediaan item Keju.,cek_ketersediaan,Sintetis_Holdout,cek_ketersediaan
+"Aku tidak tahu mau pilih yang mana, bantu pilih dong.",rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+"Kalau aku mencari pilihan yang cocok untuk camilan, apa sarannya?",rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+Menu mana yang sebaiknya aku coba lebih dulu?,rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+Ada pilihan yang bisa disarankan berdasarkan preferensiku?,rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+Bantu aku menentukan pilihan dari daftar menu.,rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+"Aku ingin mencoba sesuatu yang berbeda, ada ide?",rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+"Menurut katalog, apa yang bisa kamu sarankan?",rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+"Kalau untuk dibawa sebagai bekal, ada saran?",rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+"Aku suka rasa sederhana, pilihan mana yang cocok?",rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+Bisa bantu memilih item yang sesuai keinginanku?,rekomendasi_produk,Sintetis_Holdout,rekomendasi_produk
+"Kalau sudah menentukan menu, bagaimana lanjut checkout?",pemesanan,Sintetis_Holdout,pemesanan
+Bagaimana tahap membuat pesanan di situs toko?,pemesanan,Sintetis_Holdout,pemesanan
+"Aku mau beli, mulai dari langkah yang mana?",pemesanan,Sintetis_Holdout,pemesanan
+Di website ini alur order-nya bagaimana?,pemesanan,Sintetis_Holdout,pemesanan
+Jelaskan proses dari memilih produk sampai pesanan dibuat.,pemesanan,Sintetis_Holdout,pemesanan
+Bisakah saya memastikan isi keranjang sebelum mengirim pesanan?,pemesanan,Sintetis_Holdout,pemesanan
+Apa langkah berikutnya setelah memasukkan item ke cart?,pemesanan,Sintetis_Holdout,pemesanan
+"Kalau mau order, prosedur yang harus diikuti apa?",pemesanan,Sintetis_Holdout,pemesanan
+Bisakah pandu aku melakukan pembelian di website?,pemesanan,Sintetis_Holdout,pemesanan
+Bagaimana cara menyelesaikan transaksi pemesanan?,pemesanan,Sintetis_Holdout,pemesanan
+Roti yang datang berbeda dengan pilihan saya.,keluhan,Sintetis_Holdout,keluhan
+Saya ingin komplain karena jumlah pesanannya tidak lengkap.,keluhan,Sintetis_Holdout,keluhan
+Pesanan saya tidak diproses sebagaimana mestinya.,keluhan,Sintetis_Holdout,keluhan
+Ada ketidaksesuaian antara order dan barang yang diterima.,keluhan,Sintetis_Holdout,keluhan
+Saya perlu bantuan karena pesanan mengalami masalah.,keluhan,Sintetis_Holdout,keluhan
+Kualitas produk yang diterima mengecewakan.,keluhan,Sintetis_Holdout,keluhan
+Pesanan dibatalkan padahal saya sudah memilih produk.,keluhan,Sintetis_Holdout,keluhan
+Saya mengalami kendala ketika memesan.,keluhan,Sintetis_Holdout,pemesanan
+Bagaimana menyampaikan masalah kepada pihak toko?,keluhan,Sintetis_Holdout,keluhan
+Roti yang saya terima tidak dalam kondisi baik.,keluhan,Sintetis_Holdout,keluhan
+Siapa juara liga sepak bola musim ini?,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Bagaimana membuat aplikasi cuaca dengan JavaScript?,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Hitung integral dari fungsi x kuadrat.,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Berikan rekomendasi saham untuk trading.,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Apa berita politik terbaru?,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Bagaimana mengatasi laptop yang tidak mau menyala?,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Buatkan puisi romantis untuk pasangan saya.,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Terjemahkan paragraf bahasa Jepang ini.,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Berapa suhu Jakarta siang ini?,di_luar_konteks,Sintetis_Holdout,di_luar_konteks
+Jelaskan cara kerja mesin motor.,di_luar_konteks,Sintetis_Holdout,di_luar_konteks

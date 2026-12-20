@@ -1,0 +1,6 @@
+pertanyaan,intent,confidence,decision
+Roti apa saja yang tersedia?,tanya_produk,0.8997802119080364,LANJUTKAN_ALUR
+Bagaimana cara memesan melalui website?,pemesanan,0.9425381740901955,LANJUTKAN_ALUR
+Saya ingin menyampaikan keluhan pesanan.,keluhan,0.9724574311483062,LANJUTKAN_ALUR
+Apa rekomendasi roti untuk teman?,rekomendasi_produk,0.7869826622403252,LANJUTKAN_ALUR
+Stok historis Cream Coffee tanggal 18 April 2026 berapa?,cek_ketersediaan,0.8815813570304698,LANJUTKAN_ALUR

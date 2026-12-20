@@ -1,0 +1,11 @@
+{
+  "status": "SUCCESS",
+  "model": "gemini-3.5-flash-lite",
+  "question": "Stok historis Cream Coffee tanggal 18 April 2026 berapa?",
+  "answer": "Halo! Berdasarkan catatan stok historis per 18 April 2026 (sumber Primer_UMKM), saldo stok untuk **Cream Coffee New** (kelompok Bahan Isian) tercatat sebanyak **46 pcs**. \n\nHarap diperhatikan bahwa angka ini merupakan data snapshot historis, bukan stok *live* operasional saat ini. Ada hal lain yang ingin dicek?",
+  "product_detected": "Cream Coffee New",
+  "date_detected": "2026-04-18",
+  "retrieval_ok": true,
+  "expected_qty": 46,
+  "note": "SUCCESS mensyaratkan metadata exact cocok dan jawaban Gemini menyebut saldo historis yang diharapkan. API key tidak disimpan."
+}

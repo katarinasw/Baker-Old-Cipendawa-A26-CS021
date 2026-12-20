@@ -1,0 +1,11 @@
+pertanyaan,intent,confidence,decision
+Bagaimana ramalan cuaca Jakarta besok?,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Buatkan script Python untuk web scraping.,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Siapa tokoh politik paling berpengaruh?,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Bagaimana cara trading saham harian?,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Obat apa untuk demam tinggi?,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Jelaskan integral kalkulus.,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Siapa pemenang pertandingan sepak bola?,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Buat puisi tentang hujan.,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Bagaimana memperbaiki laptop yang mati?,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS
+Apa rekomendasi wisata di Bali?,di_luar_konteks,1.0,TOLAK_DI_LUAR_KONTEKS

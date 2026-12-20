@@ -1,0 +1,31 @@
+text,sentiment,sumber_data,prediksi
+"Rotinya enak, teksturnya empuk dan saya suka.",positif,Sintetis_Holdout,positif
+Pesanan datang sesuai jadwal dan masih bagus.,positif,Sintetis_Holdout,negatif
+Saya senang dengan keramahan staf tokonya.,positif,Sintetis_Holdout,positif
+"Pilihan roti menarik, rasanya cocok untuk saya.",positif,Sintetis_Holdout,positif
+Produk yang saya terima sesuai pesanan dan memuaskan.,positif,Sintetis_Holdout,positif
+"Rasa cream isiannya pas, tidak berlebihan.",positif,Sintetis_Holdout,negatif
+Pengalaman belanja di sini terasa nyaman.,positif,Sintetis_Holdout,positif
+Roti masih segar dan kemasannya bersih.,positif,Sintetis_Holdout,positif
+"Saya puas, kemungkinan akan pesan kembali.",positif,Sintetis_Holdout,positif
+Pelayanannya cepat serta informasinya jelas.,positif,Sintetis_Holdout,positif
+Roti originalnya cocok dengan selera saya.,positif,Sintetis_Holdout,positif
+Semua barang diterima lengkap dan rapi.,positif,Sintetis_Holdout,negatif
+"Rasanya lezat, kualitasnya bagus.",positif,Sintetis_Holdout,positif
+Toko merespons pertanyaan saya dengan baik.,positif,Sintetis_Holdout,positif
+Pembelian kali ini berjalan lancar.,positif,Sintetis_Holdout,positif
+Roti yang saya terima keras dan tidak segar.,negatif,Sintetis_Holdout,negatif
+Pesanan terlambat dan tidak ada kabar.,negatif,Sintetis_Holdout,negatif
+Produk yang dikirim tidak sama dengan yang saya pilih.,negatif,Sintetis_Holdout,negatif
+Saya kecewa karena kemasannya sobek.,negatif,Sintetis_Holdout,negatif
+Jumlah pesanan kurang dari yang dibayar.,negatif,Sintetis_Holdout,negatif
+Rasa isiannya tidak cocok dan terlalu kuat.,negatif,Sintetis_Holdout,negatif
+Admin tidak menjawab ketika saya bertanya.,negatif,Sintetis_Holdout,negatif
+Pesanan dibatalkan padahal stok terlihat tersedia.,negatif,Sintetis_Holdout,negatif
+Kualitas roti kali ini jauh dari harapan.,negatif,Sintetis_Holdout,negatif
+Produk datang dalam keadaan hancur.,negatif,Sintetis_Holdout,negatif
+Saya tidak puas dengan pengalaman belanja ini.,negatif,Sintetis_Holdout,negatif
+Informasi yang diberikan ternyata tidak sesuai.,negatif,Sintetis_Holdout,negatif
+Proses pemesanan membingungkan dan lambat.,negatif,Sintetis_Holdout,negatif
+"Roti terasa basi, saya kecewa.",negatif,Sintetis_Holdout,positif
+Saya tidak akan membeli lagi setelah kejadian ini.,negatif,Sintetis_Holdout,negatif

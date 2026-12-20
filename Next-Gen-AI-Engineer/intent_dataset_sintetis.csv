@@ -1,0 +1,661 @@
+text,intent,sumber_data
+Bisakah saya melihat daftar produk Cream Vanilla nih.,tanya_produk,Sintetis_Demo
+Aku ingin tahu detail Cream Coffee.,tanya_produk,Sintetis_Demo
+Saya ingin informasi menu toko ya.,tanya_produk,Sintetis_Demo
+"Boleh tanya, di katalog ada produk Cream Vanilla tidak?",tanya_produk,Sintetis_Demo
+"Boleh tanya, ada informasi menu selain stok?",tanya_produk,Sintetis_Demo
+"Tolong, tolong tampilkan daftar pilihan roti.",tanya_produk,Sintetis_Demo
+Apa menu yang tersedia di Baker Old boleh?,tanya_produk,Sintetis_Demo
+Roti varian Paperbag itu seperti apa?,tanya_produk,Sintetis_Demo
+"Aku mau tanya, jelaskan produk Cream Vanilla yang ada di toko.",tanya_produk,Sintetis_Demo
+"Permisi, saya ingin tahu detail Cream Pandan.",tanya_produk,Sintetis_Demo
+Saya ingin informasi menu toko tolong.,tanya_produk,Sintetis_Demo
+Tolong jelaskan item Cream Pandan di daftar toko nih.,tanya_produk,Sintetis_Demo
+"Minta info, ada informasi tentang Paperbag?",tanya_produk,Sintetis_Demo
+"Aku mau tanya, di katalog ada produk Cream Vanilla tidak?",tanya_produk,Sintetis_Demo
+"Minta info, roti varian Cream Coffee itu seperti apa?",tanya_produk,Sintetis_Demo
+"Halo, jelaskan produk Paperbag yang ada di toko.",tanya_produk,Sintetis_Demo
+Ada informasi tentang Keju nih.,tanya_produk,Sintetis_Demo
+Ada informasi tentang Keju boleh?,tanya_produk,Sintetis_Demo
+"Aku mau tanya, informasi produk Cream Coffee tersedia di mana?",tanya_produk,Sintetis_Demo
+Bisakah saya melihat daftar produk Cream Pandan tolong.,tanya_produk,Sintetis_Demo
+Bisakah saya melihat daftar produk Original boleh?,tanya_produk,Sintetis_Demo
+Jelaskan produk Cream Pandan yang ada di toko nih.,tanya_produk,Sintetis_Demo
+"Minta info, saya ingin tahu detail Keju.",tanya_produk,Sintetis_Demo
+Ada informasi tentang Cream Vanilla tolong.,tanya_produk,Sintetis_Demo
+"Minta info, bisakah saya melihat daftar produk Cream Vanilla?",tanya_produk,Sintetis_Demo
+Bisa berikan informasi tentang menu toko dong.,tanya_produk,Sintetis_Demo
+Roti varian Cream Vanilla itu seperti apa nih.,tanya_produk,Sintetis_Demo
+"Permisi, informasi produk Cokelat tersedia di mana?",tanya_produk,Sintetis_Demo
+Roti varian Cokelat itu seperti apa?,tanya_produk,Sintetis_Demo
+"Tolong, saya ingin tahu detail Keju.",tanya_produk,Sintetis_Demo
+"Halo, jelaskan produk Cream Vanilla yang ada di toko.",tanya_produk,Sintetis_Demo
+Bisakah saya melihat daftar produk Cream Pandan?,tanya_produk,Sintetis_Demo
+"Halo, tolong jelaskan item Paperbag di daftar toko.",tanya_produk,Sintetis_Demo
+"Minta info, roti varian Cokelat itu seperti apa?",tanya_produk,Sintetis_Demo
+"Boleh tanya, di katalog ada produk Paperbag tidak?",tanya_produk,Sintetis_Demo
+"Saya mau tanya, apa yang perlu saya ketahui tentang Cream Pandan?",tanya_produk,Sintetis_Demo
+"Saya mau tanya, tolong jelaskan item Original di daftar toko.",tanya_produk,Sintetis_Demo
+Ada informasi tentang Cokelat boleh?,tanya_produk,Sintetis_Demo
+Saya ingin tahu detail Cream Coffee ya.,tanya_produk,Sintetis_Demo
+"Saya mau tanya, apa nama-nama item yang dijual di toko?",tanya_produk,Sintetis_Demo
+Apa yang perlu saya ketahui tentang Cream Coffee tolong.,tanya_produk,Sintetis_Demo
+Roti varian Cokelat itu seperti apa dong.,tanya_produk,Sintetis_Demo
+"Tolong, saya ingin tahu detail Cream Coffee.",tanya_produk,Sintetis_Demo
+Di katalog ada produk Cream Pandan tidak nih.,tanya_produk,Sintetis_Demo
+"Tolong, jelaskan produk Cokelat yang ada di toko.",tanya_produk,Sintetis_Demo
+Apa yang perlu saya ketahui tentang Cokelat?,tanya_produk,Sintetis_Demo
+Bisakah saya melihat daftar produk Cream Pandan boleh?,tanya_produk,Sintetis_Demo
+Saya ingin tahu detail Cream Pandan nih.,tanya_produk,Sintetis_Demo
+Di katalog ada produk Cream Coffee tidak ya.,tanya_produk,Sintetis_Demo
+"Tolong, tolong berikan daftar produk Baker Old.",tanya_produk,Sintetis_Demo
+"Aku mau tanya, informasi produk Cokelat tersedia di mana?",tanya_produk,Sintetis_Demo
+"Halo, ada informasi tentang Original?",tanya_produk,Sintetis_Demo
+"Aku mau tanya, informasi produk Original tersedia di mana?",tanya_produk,Sintetis_Demo
+Di katalog ada produk Original tidak tolong.,tanya_produk,Sintetis_Demo
+"Saya mau tanya, roti varian Cokelat itu seperti apa?",tanya_produk,Sintetis_Demo
+Di katalog ada produk Cream Vanilla tidak boleh?,tanya_produk,Sintetis_Demo
+"Minta info, saya ingin tahu detail Paperbag.",tanya_produk,Sintetis_Demo
+"Boleh tanya, bisakah saya melihat daftar produk Cokelat?",tanya_produk,Sintetis_Demo
+"Saya mau tanya, apa yang perlu saya ketahui tentang Cokelat?",tanya_produk,Sintetis_Demo
+Ada informasi tentang Paperbag nih.,tanya_produk,Sintetis_Demo
+Roti varian Original itu seperti apa ya.,tanya_produk,Sintetis_Demo
+Informasi produk Cream Coffee tersedia di mana tolong.,tanya_produk,Sintetis_Demo
+Menu apa saja yang tersedia di Baker Old ya.,tanya_produk,Sintetis_Demo
+"Aku mau tanya, tolong berikan daftar produk Baker Old.",tanya_produk,Sintetis_Demo
+Tolong tampilkan daftar pilihan roti tolong.,tanya_produk,Sintetis_Demo
+"Halo, ada informasi tentang Cream Vanilla?",tanya_produk,Sintetis_Demo
+"Aku mau tanya, bisakah saya melihat daftar produk Cream Pandan?",tanya_produk,Sintetis_Demo
+"Minta info, apa yang perlu saya ketahui tentang Cream Vanilla?",tanya_produk,Sintetis_Demo
+"Boleh tanya, menu apa saja yang tersedia di Baker Old?",tanya_produk,Sintetis_Demo
+"Saya mau tanya, di katalog ada produk Paperbag tidak?",tanya_produk,Sintetis_Demo
+"Permisi, apa yang perlu saya ketahui tentang Cream Vanilla?",tanya_produk,Sintetis_Demo
+"Permisi, ada informasi tentang Cream Vanilla?",tanya_produk,Sintetis_Demo
+Tolong jelaskan item Cream Coffee di daftar toko dong.,tanya_produk,Sintetis_Demo
+"Saya mau tanya, saya ingin tahu detail Paperbag.",tanya_produk,Sintetis_Demo
+Di katalog ada produk Paperbag tidak boleh?,tanya_produk,Sintetis_Demo
+"Minta info, informasi produk Keju tersedia di mana?",tanya_produk,Sintetis_Demo
+Bagaimana daftar pilihan yang tersedia boleh?,tanya_produk,Sintetis_Demo
+Roti varian Cream Coffee itu seperti apa nih.,tanya_produk,Sintetis_Demo
+"Aku mau tanya, apa yang perlu saya ketahui tentang Cream Pandan?",tanya_produk,Sintetis_Demo
+Ada informasi tentang Paperbag ya.,tanya_produk,Sintetis_Demo
+"Permisi, jelaskan produk Original yang ada di toko.",tanya_produk,Sintetis_Demo
+Bisakah saya melihat daftar produk Keju dong.,tanya_produk,Sintetis_Demo
+Saya ingin tahu detail Keju boleh?,tanya_produk,Sintetis_Demo
+"Boleh tanya, jelaskan produk Cream Vanilla yang ada di toko.",tanya_produk,Sintetis_Demo
+"Aku mau tanya, bisakah saya melihat daftar produk Cream Vanilla?",tanya_produk,Sintetis_Demo
+"Saya mau tanya, saya ingin melihat katalog produk.",tanya_produk,Sintetis_Demo
+"Tolong, roti varian Original itu seperti apa?",tanya_produk,Sintetis_Demo
+"Saya mau tanya, tolong jelaskan item Cream Pandan di daftar toko.",tanya_produk,Sintetis_Demo
+"Aku mau tanya, jelaskan produk Cream Pandan yang ada di toko.",tanya_produk,Sintetis_Demo
+"Tolong, bisakah saya melihat daftar produk Paperbag?",tanya_produk,Sintetis_Demo
+"Tolong, di katalog ada produk Original tidak?",tanya_produk,Sintetis_Demo
+Informasi produk Cokelat tersedia di mana tolong.,tanya_produk,Sintetis_Demo
+"Permisi, bisakah saya melihat daftar produk Cream Coffee?",tanya_produk,Sintetis_Demo
+"Saya mau tanya, informasi produk Cream Vanilla tersedia di mana?",tanya_produk,Sintetis_Demo
+Di katalog ada produk Paperbag tidak tolong.,tanya_produk,Sintetis_Demo
+Apa yang perlu saya ketahui tentang Cream Pandan boleh?,tanya_produk,Sintetis_Demo
+Di katalog tertulis produk apa saja tolong.,tanya_produk,Sintetis_Demo
+Di katalog ada produk Keju tidak?,tanya_produk,Sintetis_Demo
+Bisakah saya melihat daftar produk Cream Coffee boleh?,tanya_produk,Sintetis_Demo
+"Permisi, roti varian Original itu seperti apa?",tanya_produk,Sintetis_Demo
+"Minta info, produk Original masih ready atau kosong?",cek_ketersediaan,Sintetis_Demo
+Apakah Cream Pandan bisa dipesan sekarang?,cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, cokelat ready hari ini tidak?",cek_ketersediaan,Sintetis_Demo
+"Minta info, apakah Cokelat sudah habis?",cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, apakah Paperbag masih tersedia sekarang?",cek_ketersediaan,Sintetis_Demo
+"Tolong, cream Coffee ready hari ini tidak?",cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, untuk Cream Vanilla, stoknya berapa saat ini?",cek_ketersediaan,Sintetis_Demo
+Bisa cek ketersediaan Cokelat tolong.,cek_ketersediaan,Sintetis_Demo
+"Untuk Keju, stoknya berapa saat ini nih.",cek_ketersediaan,Sintetis_Demo
+"Tolong, cream Pandan ready hari ini tidak?",cek_ketersediaan,Sintetis_Demo
+"Permisi, tolong cek apakah Keju tersedia.",cek_ketersediaan,Sintetis_Demo
+Produk Paperbag masih ready atau kosong tolong.,cek_ketersediaan,Sintetis_Demo
+"Minta info, untuk Cream Coffee, stoknya berapa saat ini?",cek_ketersediaan,Sintetis_Demo
+Apakah Paperbag masih tersedia sekarang?,cek_ketersediaan,Sintetis_Demo
+Produk Paperbag masih ready atau kosong boleh?,cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, apakah Original sudah habis?",cek_ketersediaan,Sintetis_Demo
+Stok Paperbag masih ada dong.,cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, cream Pandan ready hari ini tidak?",cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, produk Cream Vanilla masih ready atau kosong?",cek_ketersediaan,Sintetis_Demo
+"Aku mau tanya, saya mau memastikan Cream Coffee masih ada.",cek_ketersediaan,Sintetis_Demo
+Berapa stok terakhir yang tercatat untuk Cokelat tolong.,cek_ketersediaan,Sintetis_Demo
+Stok Cream Pandan masih ada tolong.,cek_ketersediaan,Sintetis_Demo
+"Aku mau tanya, berapa stok terakhir yang tercatat untuk Keju?",cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, untuk Original, stoknya berapa saat ini?",cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, apakah Cream Pandan sudah habis?",cek_ketersediaan,Sintetis_Demo
+Cream Vanilla ready hari ini tidak boleh?,cek_ketersediaan,Sintetis_Demo
+Bisa cek ketersediaan Cokelat dong.,cek_ketersediaan,Sintetis_Demo
+"Aku mau tanya, stok Keju masih ada?",cek_ketersediaan,Sintetis_Demo
+Apakah Paperbag bisa dipesan sekarang tolong.,cek_ketersediaan,Sintetis_Demo
+"Tolong, berapa stok terakhir yang tercatat untuk Keju?",cek_ketersediaan,Sintetis_Demo
+"Tolong, saya mau memastikan Paperbag masih ada.",cek_ketersediaan,Sintetis_Demo
+Original ready hari ini tidak ya.,cek_ketersediaan,Sintetis_Demo
+Tolong cek apakah Keju tersedia.,cek_ketersediaan,Sintetis_Demo
+Saya mau memastikan Keju masih ada ya.,cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, apakah Cream Pandan masih tersedia sekarang?",cek_ketersediaan,Sintetis_Demo
+Apakah Paperbag bisa dipesan sekarang ya.,cek_ketersediaan,Sintetis_Demo
+Produk Cream Coffee masih ready atau kosong boleh?,cek_ketersediaan,Sintetis_Demo
+"Minta info, apakah Keju bisa dipesan sekarang?",cek_ketersediaan,Sintetis_Demo
+Cream Pandan ready hari ini tidak dong.,cek_ketersediaan,Sintetis_Demo
+Tolong cek apakah Paperbag tersedia dong.,cek_ketersediaan,Sintetis_Demo
+"Tolong, berapa stok terakhir yang tercatat untuk Original?",cek_ketersediaan,Sintetis_Demo
+"Permisi, untuk Cokelat, stoknya berapa saat ini?",cek_ketersediaan,Sintetis_Demo
+"Halo, saya mau memastikan Keju masih ada.",cek_ketersediaan,Sintetis_Demo
+"Untuk Paperbag, stoknya berapa saat ini ya.",cek_ketersediaan,Sintetis_Demo
+Berapa stok terakhir yang tercatat untuk Paperbag ya.,cek_ketersediaan,Sintetis_Demo
+Apakah Cream Pandan bisa dipesan sekarang dong.,cek_ketersediaan,Sintetis_Demo
+Berapa stok terakhir yang tercatat untuk Cream Vanilla tolong.,cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, apakah Keju masih tersedia sekarang?",cek_ketersediaan,Sintetis_Demo
+"Minta info, untuk Original, stoknya berapa saat ini?",cek_ketersediaan,Sintetis_Demo
+"Minta info, saya mau memastikan Cream Vanilla masih ada.",cek_ketersediaan,Sintetis_Demo
+Berapa stok terakhir yang tercatat untuk Paperbag nih.,cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, apakah Original bisa dipesan sekarang?",cek_ketersediaan,Sintetis_Demo
+"Permisi, apakah Cream Vanilla masih tersedia sekarang?",cek_ketersediaan,Sintetis_Demo
+"Halo, berapa stok terakhir yang tercatat untuk Cream Coffee?",cek_ketersediaan,Sintetis_Demo
+"Tolong, apakah Cream Vanilla bisa dipesan sekarang?",cek_ketersediaan,Sintetis_Demo
+"Permisi, apakah Cream Vanilla bisa dipesan sekarang?",cek_ketersediaan,Sintetis_Demo
+Cream Pandan ready hari ini tidak ya.,cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, saya mau memastikan Paperbag masih ada.",cek_ketersediaan,Sintetis_Demo
+"Untuk Keju, stoknya berapa saat ini ya.",cek_ketersediaan,Sintetis_Demo
+Apakah Cream Pandan bisa dipesan sekarang boleh?,cek_ketersediaan,Sintetis_Demo
+"Minta info, berapa stok terakhir yang tercatat untuk Cream Coffee?",cek_ketersediaan,Sintetis_Demo
+"Minta info, apakah Cream Pandan bisa dipesan sekarang?",cek_ketersediaan,Sintetis_Demo
+Apa Cream Vanilla bisa dipesan sekarang?,cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, berapa stok terakhir yang tercatat untuk Cream Vanilla?",cek_ketersediaan,Sintetis_Demo
+"Aku mau tanya, paperbag ready hari ini tidak?",cek_ketersediaan,Sintetis_Demo
+Tolong cek apakah Cream Pandan tersedia dong.,cek_ketersediaan,Sintetis_Demo
+Apakah Cokelat masih tersedia sekarang dong.,cek_ketersediaan,Sintetis_Demo
+Apakah Cream Pandan sudah habis tolong.,cek_ketersediaan,Sintetis_Demo
+"Permisi, saya mau memastikan Original masih ada.",cek_ketersediaan,Sintetis_Demo
+Apakah Cream Vanilla bisa dipesan sekarang ya.,cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, stok Paperbag masih ada?",cek_ketersediaan,Sintetis_Demo
+Produk Original masih ready atau kosong dong.,cek_ketersediaan,Sintetis_Demo
+"Halo, apakah Original masih tersedia sekarang?",cek_ketersediaan,Sintetis_Demo
+"Permisi, berapa stok terakhir yang tercatat untuk Cream Coffee?",cek_ketersediaan,Sintetis_Demo
+"Aku mau tanya, stok Cream Pandan masih ada?",cek_ketersediaan,Sintetis_Demo
+Cokelat ready hari ini tidak nih.,cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, untuk Original, stoknya berapa saat ini?",cek_ketersediaan,Sintetis_Demo
+"Tolong, produk Cream Vanilla masih ready atau kosong?",cek_ketersediaan,Sintetis_Demo
+"Halo, tolong cek apakah Cokelat tersedia.",cek_ketersediaan,Sintetis_Demo
+"Minta info, produk Cokelat masih ready atau kosong?",cek_ketersediaan,Sintetis_Demo
+Berapa stok terakhir yang tercatat untuk Keju nih.,cek_ketersediaan,Sintetis_Demo
+"Minta info, tolong cek apakah Keju tersedia.",cek_ketersediaan,Sintetis_Demo
+"Tolong, saya mau memastikan Keju masih ada.",cek_ketersediaan,Sintetis_Demo
+"Aku mau tanya, apakah Cream Coffee masih tersedia sekarang?",cek_ketersediaan,Sintetis_Demo
+"Tolong, produk Original masih ready atau kosong?",cek_ketersediaan,Sintetis_Demo
+Saya mau memastikan Original masih ada dong.,cek_ketersediaan,Sintetis_Demo
+Apakah Cokelat sudah habis boleh?,cek_ketersediaan,Sintetis_Demo
+Produk Original masih ready atau kosong tolong.,cek_ketersediaan,Sintetis_Demo
+Tolong cek apakah Paperbag tersedia nih.,cek_ketersediaan,Sintetis_Demo
+"Minta info, saya mau memastikan Cream Coffee masih ada.",cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, apakah Paperbag masih tersedia sekarang?",cek_ketersediaan,Sintetis_Demo
+Bisa cek ketersediaan Cokelat boleh?,cek_ketersediaan,Sintetis_Demo
+"Saya mau tanya, cream Vanilla ready hari ini tidak?",cek_ketersediaan,Sintetis_Demo
+"Permisi, tolong cek apakah Original tersedia.",cek_ketersediaan,Sintetis_Demo
+"Boleh tanya, bisa cek ketersediaan Original?",cek_ketersediaan,Sintetis_Demo
+Apakah Cokelat masih tersedia sekarang tolong.,cek_ketersediaan,Sintetis_Demo
+Bisa cek ketersediaan Keju tolong.,cek_ketersediaan,Sintetis_Demo
+"Halo, bisa cek ketersediaan Cream Coffee?",cek_ketersediaan,Sintetis_Demo
+Apakah Cream Vanilla bisa dipesan sekarang nih.,cek_ketersediaan,Sintetis_Demo
+"Halo, produk Paperbag masih ready atau kosong?",cek_ketersediaan,Sintetis_Demo
+"Aku bingung memilih, ada rekomendasi?",rekomendasi_produk,Sintetis_Demo
+"Halo, produk mana yang cocok untuk saya coba?",rekomendasi_produk,Sintetis_Demo
+Saya ingin rekomendasi dari produk yang tersedia boleh?,rekomendasi_produk,Sintetis_Demo
+Bisa sarankan produk untuk saya?,rekomendasi_produk,Sintetis_Demo
+Saya ingin rekomendasi dari produk yang tersedia dong.,rekomendasi_produk,Sintetis_Demo
+Apa saran menu untuk camilan?,rekomendasi_produk,Sintetis_Demo
+"Tolong, apa saran menu untuk camilan?",rekomendasi_produk,Sintetis_Demo
+"Kalau mau mencoba menu baru, pilih apa ya.",rekomendasi_produk,Sintetis_Demo
+"Tolong, bisa sarankan produk untuk saya?",rekomendasi_produk,Sintetis_Demo
+"Tolong, produk mana yang cocok untuk saya coba?",rekomendasi_produk,Sintetis_Demo
+Tolong bantu pilihkan menu dari katalog nih.,rekomendasi_produk,Sintetis_Demo
+"Boleh tanya, bisa sarankan produk untuk saya?",rekomendasi_produk,Sintetis_Demo
+Berikan saran pilihan roti untuk saya.,rekomendasi_produk,Sintetis_Demo
+"Minta info, kalau mau mencoba menu baru, pilih apa?",rekomendasi_produk,Sintetis_Demo
+Bisa sarankan produk untuk saya dong.,rekomendasi_produk,Sintetis_Demo
+"Saya mau tanya, bisa sarankan produk untuk saya?",rekomendasi_produk,Sintetis_Demo
+"Saya mau tanya, apa saran menu untuk camilan?",rekomendasi_produk,Sintetis_Demo
+"Tolong, tolong bantu pilihkan menu dari katalog.",rekomendasi_produk,Sintetis_Demo
+Tolong bantu pilihkan menu dari katalog boleh?,rekomendasi_produk,Sintetis_Demo
+"Kalau saya suka rasa gurih, sebaiknya pilih apa ya.",rekomendasi_produk,Sintetis_Demo
+"Saya bingung memilih, ada rekomendasi tolong.",rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, berikan anjuran pilihan roti.",rekomendasi_produk,Sintetis_Demo
+Berikan anjuran pilihan roti boleh?,rekomendasi_produk,Sintetis_Demo
+"Minta info, berikan anjuran pilihan roti.",rekomendasi_produk,Sintetis_Demo
+"Kalau saya suka rasa gurih, sebaiknya pilih apa boleh?",rekomendasi_produk,Sintetis_Demo
+"Halo, berikan anjuran pilihan roti.",rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, tolong bantu pilihkan menu dari katalog.",rekomendasi_produk,Sintetis_Demo
+"Saya mau tanya, tolong bantu pilihkan menu dari katalog.",rekomendasi_produk,Sintetis_Demo
+Apa pilihan yang bisa kamu rekomendasikan ya.,rekomendasi_produk,Sintetis_Demo
+Apa pilihan yang bisa kamu rekomendasikan?,rekomendasi_produk,Sintetis_Demo
+"Saya bingung memilih, ada rekomendasi nih.",rekomendasi_produk,Sintetis_Demo
+Apa pilihan yang bisa kamu rekomendasikan dong.,rekomendasi_produk,Sintetis_Demo
+"Saya mau tanya, berikan anjuran pilihan roti.",rekomendasi_produk,Sintetis_Demo
+Berikan anjuran pilihan roti ya.,rekomendasi_produk,Sintetis_Demo
+Tolong bantu pilihkan menu dari katalog tolong.,rekomendasi_produk,Sintetis_Demo
+Produk mana yang cocok untuk saya coba?,rekomendasi_produk,Sintetis_Demo
+Bisa sarankan produk untuk saya nih.,rekomendasi_produk,Sintetis_Demo
+"Tolong, saya suka roti yang tidak terlalu manis, rekomendasinya apa?",rekomendasi_produk,Sintetis_Demo
+"Permisi, kalau mau mencoba menu baru, pilih apa?",rekomendasi_produk,Sintetis_Demo
+"Boleh tanya, produk mana yang cocok untuk saya coba?",rekomendasi_produk,Sintetis_Demo
+"Boleh tanya, kalau mau mencoba menu baru, pilih apa?",rekomendasi_produk,Sintetis_Demo
+"Kalau saya suka rasa gurih, sebaiknya pilih apa dong.",rekomendasi_produk,Sintetis_Demo
+"Minta info, tolong bantu pilihkan menu dari katalog.",rekomendasi_produk,Sintetis_Demo
+Tolong bantu pilihkan menu dari katalog.,rekomendasi_produk,Sintetis_Demo
+"Permisi, saya bingung memilih, ada rekomendasi?",rekomendasi_produk,Sintetis_Demo
+"Permisi, tolong bantu pilihkan menu dari katalog.",rekomendasi_produk,Sintetis_Demo
+"Halo, menu apa yang cocok untuk teman minum kopi?",rekomendasi_produk,Sintetis_Demo
+"Boleh tanya, saya suka roti yang tidak terlalu manis, rekomendasinya apa?",rekomendasi_produk,Sintetis_Demo
+"Aku suka roti yang tidak terlalu manis, rekomendasinya apa?",rekomendasi_produk,Sintetis_Demo
+Berikan anjuran pilihan roti tolong.,rekomendasi_produk,Sintetis_Demo
+"Saya suka roti yang tidak terlalu manis, rekomendasinya apa nih.",rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, kalau saya suka rasa gurih, sebaiknya pilih apa?",rekomendasi_produk,Sintetis_Demo
+Bisa sarankan produk untuk saya tolong.,rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, apa pilihan yang bisa kamu rekomendasikan?",rekomendasi_produk,Sintetis_Demo
+"Kalau mau mencoba menu baru, pilih apa tolong.",rekomendasi_produk,Sintetis_Demo
+"Halo, saya suka roti yang tidak terlalu manis, rekomendasinya apa?",rekomendasi_produk,Sintetis_Demo
+Berikan anjuran pilihan roti dong.,rekomendasi_produk,Sintetis_Demo
+Produk mana yang cocok untuk saya coba dong.,rekomendasi_produk,Sintetis_Demo
+"Saya mau tanya, kalau mau mencoba menu baru, pilih apa?",rekomendasi_produk,Sintetis_Demo
+Tolong bantu pilihkan menu dari katalog dong.,rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, menu apa yang cocok untuk teman minum kopi?",rekomendasi_produk,Sintetis_Demo
+"Minta info, apa pilihan yang bisa kamu rekomendasikan?",rekomendasi_produk,Sintetis_Demo
+"Kalau saya suka rasa gurih, sebaiknya pilih apa nih.",rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, kalau mau mencoba menu baru, pilih apa?",rekomendasi_produk,Sintetis_Demo
+"Saya bingung memilih, ada rekomendasi ya.",rekomendasi_produk,Sintetis_Demo
+Produk mana yang cocok untuk saya coba ya.,rekomendasi_produk,Sintetis_Demo
+"Saya suka roti yang tidak terlalu manis, rekomendasinya apa tolong.",rekomendasi_produk,Sintetis_Demo
+"Tolong, berikan anjuran pilihan roti.",rekomendasi_produk,Sintetis_Demo
+"Permisi, produk mana yang cocok untuk saya coba?",rekomendasi_produk,Sintetis_Demo
+"Halo, kalau saya suka rasa gurih, sebaiknya pilih apa?",rekomendasi_produk,Sintetis_Demo
+Berikan anjuran pilihan roti nih.,rekomendasi_produk,Sintetis_Demo
+Berikan saran pilihan roti untuk saya dong.,rekomendasi_produk,Sintetis_Demo
+Menu apa yang cocok untuk teman minum kopi dong.,rekomendasi_produk,Sintetis_Demo
+"Halo, berikan saran pilihan roti untuk saya.",rekomendasi_produk,Sintetis_Demo
+"Tolong, menu apa yang cocok untuk teman minum kopi?",rekomendasi_produk,Sintetis_Demo
+"Halo, saya ingin rekomendasi dari produk yang tersedia.",rekomendasi_produk,Sintetis_Demo
+Apa pilihan yang bisa kamu rekomendasikan boleh?,rekomendasi_produk,Sintetis_Demo
+"Saya suka roti yang tidak terlalu manis, rekomendasinya apa dong.",rekomendasi_produk,Sintetis_Demo
+"Kalau mau mencoba menu baru, pilih apa dong.",rekomendasi_produk,Sintetis_Demo
+"Minta info, berikan saran pilihan roti untuk saya.",rekomendasi_produk,Sintetis_Demo
+"Halo, apa saran menu untuk camilan?",rekomendasi_produk,Sintetis_Demo
+"Saya bingung memilih, ada rekomendasi boleh?",rekomendasi_produk,Sintetis_Demo
+"Minta info, apa saran menu untuk camilan?",rekomendasi_produk,Sintetis_Demo
+"Boleh tanya, kalau saya suka rasa gurih, sebaiknya pilih apa?",rekomendasi_produk,Sintetis_Demo
+Apa saran menu untuk camilan nih.,rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, saya ingin rekomendasi dari produk yang tersedia.",rekomendasi_produk,Sintetis_Demo
+Menu apa yang cocok untuk teman minum kopi nih.,rekomendasi_produk,Sintetis_Demo
+Menu apa yang cocok untuk teman minum kopi boleh?,rekomendasi_produk,Sintetis_Demo
+"Boleh tanya, saya bingung memilih, ada rekomendasi?",rekomendasi_produk,Sintetis_Demo
+"Tolong, saya bingung memilih, ada rekomendasi?",rekomendasi_produk,Sintetis_Demo
+Saya ingin rekomendasi dari produk yang tersedia ya.,rekomendasi_produk,Sintetis_Demo
+Menu apa yang cocok untuk teman minum kopi ya.,rekomendasi_produk,Sintetis_Demo
+"Halo, apa pilihan yang bisa kamu rekomendasikan?",rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, bisa sarankan produk untuk saya?",rekomendasi_produk,Sintetis_Demo
+"Minta info, saya bingung memilih, ada rekomendasi?",rekomendasi_produk,Sintetis_Demo
+Saya ingin rekomendasi dari produk yang tersedia.,rekomendasi_produk,Sintetis_Demo
+Saya ingin rekomendasi dari produk yang tersedia tolong.,rekomendasi_produk,Sintetis_Demo
+Produk mana yang cocok untuk saya coba tolong.,rekomendasi_produk,Sintetis_Demo
+"Aku mau tanya, saya suka roti yang tidak terlalu manis, rekomendasinya apa?",rekomendasi_produk,Sintetis_Demo
+"Permisi, menu apa yang cocok untuk teman minum kopi?",rekomendasi_produk,Sintetis_Demo
+Bagaimana prosedur pesan melalui website ya.,pemesanan,Sintetis_Demo
+Bagaimana prosedur pesan melalui website tolong.,pemesanan,Sintetis_Demo
+"Saya ingin melakukan order, langkahnya apa?",pemesanan,Sintetis_Demo
+"Minta info, di mana saya bisa memesan roti?",pemesanan,Sintetis_Demo
+Bagaimana cara memasukkan produk ke keranjang nih.,pemesanan,Sintetis_Demo
+"Minta info, bagaimana cara melakukan pemesanan?",pemesanan,Sintetis_Demo
+Bagaimana prosedur pesan melalui website dong.,pemesanan,Sintetis_Demo
+"Boleh tanya, di mana saya bisa memesan roti?",pemesanan,Sintetis_Demo
+"Minta info, tolong jelaskan langkah pemesanan.",pemesanan,Sintetis_Demo
+"Boleh tanya, apa yang perlu saya lakukan untuk memesan?",pemesanan,Sintetis_Demo
+Apa yang perlu saya lakukan untuk memesan ya.,pemesanan,Sintetis_Demo
+"Minta info, bisakah dijelaskan alur pembelian di website?",pemesanan,Sintetis_Demo
+"Saya mau tanya, bagaimana cara melakukan pemesanan?",pemesanan,Sintetis_Demo
+Apakah pesanan bisa dibuat lewat website ya.,pemesanan,Sintetis_Demo
+"Aku mau tanya, setelah memilih menu, bagaimana menyelesaikan pesanan?",pemesanan,Sintetis_Demo
+"Saya mau tanya, apa yang perlu saya lakukan untuk memesan?",pemesanan,Sintetis_Demo
+"Aku mau tanya, bagaimana cara melakukan pemesanan?",pemesanan,Sintetis_Demo
+Apakah pesanan bisa dibuat lewat website nih.,pemesanan,Sintetis_Demo
+Bisakah dijelaskan alur pembelian di website tolong.,pemesanan,Sintetis_Demo
+Bagaimana mengonfirmasi keranjang belanja tolong.,pemesanan,Sintetis_Demo
+"Kalau mau order, prosedurnya bagaimana ya.",pemesanan,Sintetis_Demo
+"Permisi, bagaimana prosedur pesan melalui website?",pemesanan,Sintetis_Demo
+"Permisi, bagaimana mengonfirmasi keranjang belanja?",pemesanan,Sintetis_Demo
+Bagaimana tahap checkout di situs toko tolong.,pemesanan,Sintetis_Demo
+"Kalau mau order, prosedurnya bagaimana nih.",pemesanan,Sintetis_Demo
+Apa yang perlu saya lakukan untuk memesan boleh?,pemesanan,Sintetis_Demo
+"Setelah memilih menu, bagaimana menyelesaikan pesanan?",pemesanan,Sintetis_Demo
+"Halo, saya ingin melakukan order, langkahnya apa?",pemesanan,Sintetis_Demo
+"Aku ingin melakukan order, langkahnya apa?",pemesanan,Sintetis_Demo
+"Halo, tolong jelaskan langkah pemesanan.",pemesanan,Sintetis_Demo
+"Boleh tanya, bagaimana mengonfirmasi keranjang belanja?",pemesanan,Sintetis_Demo
+"Minta info, saya ingin melakukan order, langkahnya apa?",pemesanan,Sintetis_Demo
+"Boleh tanya, saya ingin melakukan order, langkahnya apa?",pemesanan,Sintetis_Demo
+"Tolong, bisakah dijelaskan alur pembelian di website?",pemesanan,Sintetis_Demo
+"Setelah memilih menu, bagaimana menyelesaikan pesanan tolong.",pemesanan,Sintetis_Demo
+Bagaimana mengonfirmasi keranjang belanja boleh?,pemesanan,Sintetis_Demo
+"Tolong, setelah memilih menu, bagaimana menyelesaikan pesanan?",pemesanan,Sintetis_Demo
+"Boleh tanya, tolong jelaskan langkah pemesanan.",pemesanan,Sintetis_Demo
+Bagaimana tahap checkout di situs toko ya.,pemesanan,Sintetis_Demo
+Apa pesanan bisa dibuat lewat website?,pemesanan,Sintetis_Demo
+"Saya mau tanya, tolong jelaskan langkah pemesanan.",pemesanan,Sintetis_Demo
+Di mana saya bisa memesan roti ya.,pemesanan,Sintetis_Demo
+"Saya ingin melakukan order, langkahnya apa ya.",pemesanan,Sintetis_Demo
+Tolong jelaskan langkah pemesanan ya.,pemesanan,Sintetis_Demo
+"Permisi, bagaimana cara memasukkan produk ke keranjang?",pemesanan,Sintetis_Demo
+"Permisi, kalau mau order, prosedurnya bagaimana?",pemesanan,Sintetis_Demo
+Bagaimana mengonfirmasi keranjang belanja dong.,pemesanan,Sintetis_Demo
+"Saya ingin melakukan order, langkahnya apa dong.",pemesanan,Sintetis_Demo
+Apa yang perlu saya lakukan untuk memesan?,pemesanan,Sintetis_Demo
+"Saya mau tanya, bagaimana mengonfirmasi keranjang belanja?",pemesanan,Sintetis_Demo
+Tolong jelaskan langkah pemesanan dong.,pemesanan,Sintetis_Demo
+"Aku mau tanya, bisakah dijelaskan alur pembelian di website?",pemesanan,Sintetis_Demo
+Di mana saya bisa memesan roti boleh?,pemesanan,Sintetis_Demo
+"Saya mau tanya, bagaimana cara memasukkan produk ke keranjang?",pemesanan,Sintetis_Demo
+Gimana tahap checkout di situs toko?,pemesanan,Sintetis_Demo
+"Minta info, bagaimana mengonfirmasi keranjang belanja?",pemesanan,Sintetis_Demo
+Bagaimana cara melakukan pemesanan tolong.,pemesanan,Sintetis_Demo
+Bagaimana tahap checkout di situs toko boleh?,pemesanan,Sintetis_Demo
+"Saya ingin melakukan order, langkahnya apa tolong.",pemesanan,Sintetis_Demo
+"Tolong, apakah pesanan bisa dibuat lewat website?",pemesanan,Sintetis_Demo
+"Boleh tanya, kalau mau order, prosedurnya bagaimana?",pemesanan,Sintetis_Demo
+Bagaimana cara melakukan pemesanan ya.,pemesanan,Sintetis_Demo
+"Boleh tanya, setelah memilih menu, bagaimana menyelesaikan pesanan?",pemesanan,Sintetis_Demo
+"Setelah memilih menu, bagaimana menyelesaikan pesanan nih.",pemesanan,Sintetis_Demo
+"Aku mau tanya, bagaimana mengonfirmasi keranjang belanja?",pemesanan,Sintetis_Demo
+Di mana saya bisa memesan roti tolong.,pemesanan,Sintetis_Demo
+"Aku mau tanya, kalau mau order, prosedurnya bagaimana?",pemesanan,Sintetis_Demo
+Bagaimana tahap checkout di situs toko nih.,pemesanan,Sintetis_Demo
+Gimana mengonfirmasi keranjang belanja?,pemesanan,Sintetis_Demo
+"Saya mau tanya, bagaimana tahap checkout di situs toko?",pemesanan,Sintetis_Demo
+"Minta info, kalau mau order, prosedurnya bagaimana?",pemesanan,Sintetis_Demo
+"Boleh tanya, bagaimana cara memasukkan produk ke keranjang?",pemesanan,Sintetis_Demo
+"Permisi, saya ingin melakukan order, langkahnya apa?",pemesanan,Sintetis_Demo
+Bagaimana cara memasukkan produk ke keranjang boleh?,pemesanan,Sintetis_Demo
+Apakah pesanan bisa dibuat lewat website?,pemesanan,Sintetis_Demo
+Gimana prosedur pesan melalui website?,pemesanan,Sintetis_Demo
+"Halo, bagaimana mengonfirmasi keranjang belanja?",pemesanan,Sintetis_Demo
+"Kalau mau order, prosedurnya bagaimana tolong.",pemesanan,Sintetis_Demo
+"Permisi, apa yang perlu saya lakukan untuk memesan?",pemesanan,Sintetis_Demo
+"Setelah memilih menu, bagaimana menyelesaikan pesanan boleh?",pemesanan,Sintetis_Demo
+Bagaimana prosedur pesan melalui website?,pemesanan,Sintetis_Demo
+Apa yang perlu saya lakukan untuk memesan dong.,pemesanan,Sintetis_Demo
+"Kalau mau order, prosedurnya bagaimana boleh?",pemesanan,Sintetis_Demo
+Gimana cara melakukan pemesanan?,pemesanan,Sintetis_Demo
+Bagaimana cara memasukkan produk ke keranjang?,pemesanan,Sintetis_Demo
+Bisakah dijelaskan alur pembelian di website dong.,pemesanan,Sintetis_Demo
+"Halo, setelah memilih menu, bagaimana menyelesaikan pesanan?",pemesanan,Sintetis_Demo
+"Aku mau tanya, di mana saya bisa memesan roti?",pemesanan,Sintetis_Demo
+"Aku mau tanya, apa yang perlu saya lakukan untuk memesan?",pemesanan,Sintetis_Demo
+"Halo, bagaimana cara memasukkan produk ke keranjang?",pemesanan,Sintetis_Demo
+"Permisi, apakah pesanan bisa dibuat lewat website?",pemesanan,Sintetis_Demo
+"Kalau mau order, prosedurnya bagaimana?",pemesanan,Sintetis_Demo
+"Saya ingin melakukan order, langkahnya apa boleh?",pemesanan,Sintetis_Demo
+"Halo, apakah pesanan bisa dibuat lewat website?",pemesanan,Sintetis_Demo
+"Boleh tanya, bagaimana prosedur pesan melalui website?",pemesanan,Sintetis_Demo
+Bagaimana cara melakukan pemesanan boleh?,pemesanan,Sintetis_Demo
+"Boleh tanya, apakah pesanan bisa dibuat lewat website?",pemesanan,Sintetis_Demo
+"Halo, kalau mau order, prosedurnya bagaimana?",pemesanan,Sintetis_Demo
+"Halo, bisakah dijelaskan alur pembelian di website?",pemesanan,Sintetis_Demo
+Bagaimana mengonfirmasi keranjang belanja?,pemesanan,Sintetis_Demo
+"Aku mau tanya, produk yang datang kondisinya kurang baik.",keluhan,Sintetis_Demo
+"Halo, saya menerima produk yang salah.",keluhan,Sintetis_Demo
+"Permisi, pesanan saya terlambat diproses.",keluhan,Sintetis_Demo
+Jumlah roti yang diterima kurang dari pesanan tolong.,keluhan,Sintetis_Demo
+"Boleh tanya, pesanan saya dibatalkan tanpa penjelasan.",keluhan,Sintetis_Demo
+Pesanan saya terlambat diproses.,keluhan,Sintetis_Demo
+Saya kecewa dengan pelayanan pesanan ini nih.,keluhan,Sintetis_Demo
+"Minta info, bagaimana menyampaikan masalah terkait pembelian?",keluhan,Sintetis_Demo
+Saya menerima produk yang salah boleh?,keluhan,Sintetis_Demo
+Saya ingin menyampaikan keluhan tentang pesanan ya.,keluhan,Sintetis_Demo
+Ada masalah dengan pesanan saya nih.,keluhan,Sintetis_Demo
+Saya kecewa dengan pelayanan pesanan ini ya.,keluhan,Sintetis_Demo
+"Minta info, bagaimana cara melaporkan kesalahan pesanan?",keluhan,Sintetis_Demo
+Bagaimana cara melaporkan kesalahan pesanan tolong.,keluhan,Sintetis_Demo
+Bagaimana menyampaikan masalah terkait pembelian?,keluhan,Sintetis_Demo
+Informasi stok di website tidak sesuai kenyataan ya.,keluhan,Sintetis_Demo
+Bagaimana menyampaikan masalah terkait pembelian boleh?,keluhan,Sintetis_Demo
+Bagaimana cara melaporkan kesalahan pesanan ya.,keluhan,Sintetis_Demo
+"Tolong, bagaimana cara melaporkan kesalahan pesanan?",keluhan,Sintetis_Demo
+"Boleh tanya, jumlah roti yang diterima kurang dari pesanan.",keluhan,Sintetis_Demo
+Jumlah roti yang diterima kurang dari pesanan boleh?,keluhan,Sintetis_Demo
+"Tolong, saya ingin komplain kepada pihak toko.",keluhan,Sintetis_Demo
+"Halo, informasi stok di website tidak sesuai kenyataan.",keluhan,Sintetis_Demo
+"Minta info, saya menerima produk yang salah.",keluhan,Sintetis_Demo
+"Halo, bagaimana menyampaikan masalah terkait pembelian?",keluhan,Sintetis_Demo
+Saya menerima produk yang salah tolong.,keluhan,Sintetis_Demo
+Saya ingin komplain kepada pihak toko ya.,keluhan,Sintetis_Demo
+Saya ingin komplain kepada pihak toko boleh?,keluhan,Sintetis_Demo
+Informasi stok di website tidak sesuai kenyataan dong.,keluhan,Sintetis_Demo
+"Aku mau tanya, jumlah roti yang diterima kurang dari pesanan.",keluhan,Sintetis_Demo
+Bagaimana cara melaporkan kesalahan pesanan boleh?,keluhan,Sintetis_Demo
+Pesanan saya terlambat diproses dong.,keluhan,Sintetis_Demo
+Jumlah roti yang diterima kurang dari pesanan dong.,keluhan,Sintetis_Demo
+"Aku mau tanya, bagaimana menyampaikan masalah terkait pembelian?",keluhan,Sintetis_Demo
+Ada masalah dengan pesanan saya boleh?,keluhan,Sintetis_Demo
+"Minta info, saya ingin menyampaikan keluhan tentang pesanan.",keluhan,Sintetis_Demo
+Bagaimana menyampaikan masalah terkait pembelian ya.,keluhan,Sintetis_Demo
+"Saya mau tanya, pesanan saya terlambat diproses.",keluhan,Sintetis_Demo
+"Boleh tanya, pesanan saya terlambat diproses.",keluhan,Sintetis_Demo
+Pesanan yang saya terima tidak sesuai boleh?,keluhan,Sintetis_Demo
+Pesanan saya terlambat diproses nih.,keluhan,Sintetis_Demo
+"Tolong, bagaimana menyampaikan masalah terkait pembelian?",keluhan,Sintetis_Demo
+Bagaimana cara melaporkan kesalahan pesanan?,keluhan,Sintetis_Demo
+"Aku mau tanya, saya ingin menyampaikan keluhan tentang pesanan.",keluhan,Sintetis_Demo
+"Boleh tanya, informasi stok di website tidak sesuai kenyataan.",keluhan,Sintetis_Demo
+"Aku mau tanya, ada masalah dengan pesanan saya.",keluhan,Sintetis_Demo
+"Tolong, saya ingin menyampaikan keluhan tentang pesanan.",keluhan,Sintetis_Demo
+"Boleh tanya, bagaimana menyampaikan masalah terkait pembelian?",keluhan,Sintetis_Demo
+"Halo, pesanan saya dibatalkan tanpa penjelasan.",keluhan,Sintetis_Demo
+"Aku mau tanya, pesanan yang saya terima tidak sesuai.",keluhan,Sintetis_Demo
+Ada masalah dengan pesanan saya.,keluhan,Sintetis_Demo
+"Saya mau tanya, saya menerima produk yang salah.",keluhan,Sintetis_Demo
+"Boleh tanya, saya kecewa dengan pelayanan pesanan ini.",keluhan,Sintetis_Demo
+Pesanan yang saya terima tidak sesuai nih.,keluhan,Sintetis_Demo
+Produk yang datang kondisinya kurang baik boleh?,keluhan,Sintetis_Demo
+Pesanan saya dibatalkan tanpa penjelasan boleh?,keluhan,Sintetis_Demo
+Pesanan saya terlambat diproses tolong.,keluhan,Sintetis_Demo
+Produk yang datang kondisinya kurang baik.,keluhan,Sintetis_Demo
+Produk yang datang kondisinya kurang baik nih.,keluhan,Sintetis_Demo
+"Boleh tanya, saya ingin menyampaikan keluhan tentang pesanan.",keluhan,Sintetis_Demo
+Saya menerima produk yang salah.,keluhan,Sintetis_Demo
+"Saya mau tanya, produk yang datang kondisinya kurang baik.",keluhan,Sintetis_Demo
+Bagaimana menyampaikan masalah terkait pembelian nih.,keluhan,Sintetis_Demo
+"Tolong, pesanan saya terlambat diproses.",keluhan,Sintetis_Demo
+"Saya mau tanya, bagaimana menyampaikan masalah terkait pembelian?",keluhan,Sintetis_Demo
+Pesanan yang saya terima tidak sesuai tolong.,keluhan,Sintetis_Demo
+"Permisi, saya kecewa dengan pelayanan pesanan ini.",keluhan,Sintetis_Demo
+Jumlah roti yang diterima kurang dari pesanan nih.,keluhan,Sintetis_Demo
+"Saya mau tanya, pesanan yang saya terima tidak sesuai.",keluhan,Sintetis_Demo
+"Minta info, jumlah roti yang diterima kurang dari pesanan.",keluhan,Sintetis_Demo
+"Permisi, pesanan yang saya terima tidak sesuai.",keluhan,Sintetis_Demo
+Saya ingin menyampaikan keluhan tentang pesanan boleh?,keluhan,Sintetis_Demo
+Bagaimana menyampaikan masalah terkait pembelian dong.,keluhan,Sintetis_Demo
+"Aku mau tanya, saya kecewa dengan pelayanan pesanan ini.",keluhan,Sintetis_Demo
+Aku menerima produk yang salah.,keluhan,Sintetis_Demo
+Pesanan saya dibatalkan tanpa penjelasan.,keluhan,Sintetis_Demo
+Ada masalah dengan pesanan saya tolong.,keluhan,Sintetis_Demo
+"Permisi, saya menerima produk yang salah.",keluhan,Sintetis_Demo
+Saya ingin komplain kepada pihak toko tolong.,keluhan,Sintetis_Demo
+"Boleh tanya, pesanan yang saya terima tidak sesuai.",keluhan,Sintetis_Demo
+"Saya mau tanya, ada masalah dengan pesanan saya.",keluhan,Sintetis_Demo
+Pesanan saya terlambat diproses ya.,keluhan,Sintetis_Demo
+"Tolong, pesanan yang saya terima tidak sesuai.",keluhan,Sintetis_Demo
+Saya menerima produk yang salah ya.,keluhan,Sintetis_Demo
+Produk yang datang kondisinya kurang baik dong.,keluhan,Sintetis_Demo
+"Permisi, bagaimana cara melaporkan kesalahan pesanan?",keluhan,Sintetis_Demo
+Pesanan yang saya terima tidak sesuai.,keluhan,Sintetis_Demo
+Gimana cara melaporkan kesalahan pesanan?,keluhan,Sintetis_Demo
+Ada masalah dengan pesanan saya ya.,keluhan,Sintetis_Demo
+"Halo, saya ingin menyampaikan keluhan tentang pesanan.",keluhan,Sintetis_Demo
+Saya ingin menyampaikan keluhan tentang pesanan dong.,keluhan,Sintetis_Demo
+Bagaimana cara melaporkan kesalahan pesanan nih.,keluhan,Sintetis_Demo
+"Halo, produk yang datang kondisinya kurang baik.",keluhan,Sintetis_Demo
+"Boleh tanya, saya ingin komplain kepada pihak toko.",keluhan,Sintetis_Demo
+Produk yang datang kondisinya kurang baik ya.,keluhan,Sintetis_Demo
+Saya menerima produk yang salah nih.,keluhan,Sintetis_Demo
+"Minta info, saya ingin komplain kepada pihak toko.",keluhan,Sintetis_Demo
+"Permisi, saya ingin menyampaikan keluhan tentang pesanan.",keluhan,Sintetis_Demo
+Bagaimana cara melaporkan kesalahan pesanan dong.,keluhan,Sintetis_Demo
+"Halo, bagaimana cara melaporkan kesalahan pesanan?",keluhan,Sintetis_Demo
+"Minta info, apa hasil pertandingan badminton kemarin?",di_luar_konteks,Sintetis_Demo
+"Halo, berikan resep masakan selain roti.",di_luar_konteks,Sintetis_Demo
+Apa rekomendasi wisata di Bali tolong.,di_luar_konteks,Sintetis_Demo
+Tuliskan puisi tentang hujan ya.,di_luar_konteks,Sintetis_Demo
+"Minta info, berapa suhu di Bandung sekarang?",di_luar_konteks,Sintetis_Demo
+Tuliskan puisi tentang hujan boleh?,di_luar_konteks,Sintetis_Demo
+"Permisi, jelaskan teori relativitas Einstein.",di_luar_konteks,Sintetis_Demo
+"Minta info, apa rekomendasi film horor terbaru?",di_luar_konteks,Sintetis_Demo
+"Aku mau tanya, jelaskan integral dan turunan kalkulus.",di_luar_konteks,Sintetis_Demo
+Bagaimana cara menanam cabai di rumah tolong.,di_luar_konteks,Sintetis_Demo
+"Halo, apa resep masakan ayam kecap?",di_luar_konteks,Sintetis_Demo
+Bagaimana cara belajar bahasa Korea dong.,di_luar_konteks,Sintetis_Demo
+"Halo, siapa presiden negara lain?",di_luar_konteks,Sintetis_Demo
+"Tolong, bagaimana cara menanam cabai di rumah?",di_luar_konteks,Sintetis_Demo
+"Tolong, berapa suhu di Bandung sekarang?",di_luar_konteks,Sintetis_Demo
+Bagaimana cara mengobati sakit kepala?,di_luar_konteks,Sintetis_Demo
+"Aku mau tanya, bagaimana strategi trading saham?",di_luar_konteks,Sintetis_Demo
+Apa rekomendasi film horor terbaru dong.,di_luar_konteks,Sintetis_Demo
+Jelaskan integral dan turunan kalkulus nih.,di_luar_konteks,Sintetis_Demo
+"Boleh tanya, buatkan program Python untuk mengurutkan angka.",di_luar_konteks,Sintetis_Demo
+Berapa suhu di Bandung sekarang nih.,di_luar_konteks,Sintetis_Demo
+"Minta info, siapa presiden negara lain?",di_luar_konteks,Sintetis_Demo
+"Permisi, buatkan program Python untuk mengurutkan angka.",di_luar_konteks,Sintetis_Demo
+Bantu saya memperbaiki laptop yang rusak boleh?,di_luar_konteks,Sintetis_Demo
+"Tolong, berikan resep masakan selain roti.",di_luar_konteks,Sintetis_Demo
+Jelaskan integral dan turunan kalkulus.,di_luar_konteks,Sintetis_Demo
+"Halo, apa hasil pertandingan badminton kemarin?",di_luar_konteks,Sintetis_Demo
+Apa rekomendasi film horor terbaru tolong.,di_luar_konteks,Sintetis_Demo
+"Boleh tanya, apa hasil pertandingan badminton kemarin?",di_luar_konteks,Sintetis_Demo
+Siapa pemenang pemilu di negara lain nih.,di_luar_konteks,Sintetis_Demo
+"Halo, siapa pemenang pemilu di negara lain?",di_luar_konteks,Sintetis_Demo
+Bagaimana cara belajar bahasa Korea ya.,di_luar_konteks,Sintetis_Demo
+Bagaimana cara mengobati sakit kepala tolong.,di_luar_konteks,Sintetis_Demo
+"Aku mau tanya, berapa suhu di Bandung sekarang?",di_luar_konteks,Sintetis_Demo
+"Minta info, buatkan program Python untuk mengurutkan angka.",di_luar_konteks,Sintetis_Demo
+"Tolong, apa rekomendasi film horor terbaru?",di_luar_konteks,Sintetis_Demo
+"Aku mau tanya, apa hasil pertandingan badminton kemarin?",di_luar_konteks,Sintetis_Demo
+"Tolong, jelaskan konsep blockchain dan cryptocurrency.",di_luar_konteks,Sintetis_Demo
+"Permisi, siapa presiden negara lain?",di_luar_konteks,Sintetis_Demo
+"Halo, bagaimana cara mengobati sakit kepala?",di_luar_konteks,Sintetis_Demo
+"Minta info, bagaimana cara mengobati sakit kepala?",di_luar_konteks,Sintetis_Demo
+"Minta info, jelaskan teori relativitas Einstein.",di_luar_konteks,Sintetis_Demo
+"Permisi, apa rekomendasi film horor terbaru?",di_luar_konteks,Sintetis_Demo
+"Permisi, apa hasil pertandingan badminton kemarin?",di_luar_konteks,Sintetis_Demo
+"Minta info, apa resep masakan ayam kecap?",di_luar_konteks,Sintetis_Demo
+Bagaimana cara membuat aplikasi kalender boleh?,di_luar_konteks,Sintetis_Demo
+Berikan resep masakan selain roti dong.,di_luar_konteks,Sintetis_Demo
+"Boleh tanya, berikan resep masakan selain roti.",di_luar_konteks,Sintetis_Demo
+"Aku mau tanya, siapa pemenang pemilu di negara lain?",di_luar_konteks,Sintetis_Demo
+"Minta info, apa rekomendasi wisata di Bali?",di_luar_konteks,Sintetis_Demo
+Bantu saya memperbaiki laptop yang rusak ya.,di_luar_konteks,Sintetis_Demo
+Jelaskan konsep blockchain dan cryptocurrency tolong.,di_luar_konteks,Sintetis_Demo
+"Tolong, apa rekomendasi wisata di Bali?",di_luar_konteks,Sintetis_Demo
+"Tolong, siapa presiden negara lain?",di_luar_konteks,Sintetis_Demo
+Apa rekomendasi film horor terbaru?,di_luar_konteks,Sintetis_Demo
+"Saya mau tanya, jelaskan teori relativitas Einstein.",di_luar_konteks,Sintetis_Demo
+Bagaimana strategi trading saham nih.,di_luar_konteks,Sintetis_Demo
+Gimana strategi trading saham?,di_luar_konteks,Sintetis_Demo
+Bagaimana strategi trading saham?,di_luar_konteks,Sintetis_Demo
+"Saya mau tanya, bagaimana prakiraan cuaca besok?",di_luar_konteks,Sintetis_Demo
+"Boleh tanya, bagaimana cara menanam cabai di rumah?",di_luar_konteks,Sintetis_Demo
+Bantu saya memperbaiki laptop yang rusak tolong.,di_luar_konteks,Sintetis_Demo
+"Boleh tanya, bagaimana cara membuat aplikasi kalender?",di_luar_konteks,Sintetis_Demo
+"Minta info, bantu saya memperbaiki laptop yang rusak.",di_luar_konteks,Sintetis_Demo
+Bagaimana strategi trading saham dong.,di_luar_konteks,Sintetis_Demo
+"Halo, berapa suhu di Bandung sekarang?",di_luar_konteks,Sintetis_Demo
+Apa rekomendasi wisata di Bali boleh?,di_luar_konteks,Sintetis_Demo
+Bagaimana cara belajar bahasa Korea?,di_luar_konteks,Sintetis_Demo
+"Boleh tanya, bagaimana strategi trading saham?",di_luar_konteks,Sintetis_Demo
+"Saya mau tanya, tuliskan puisi tentang hujan.",di_luar_konteks,Sintetis_Demo
+Berikan resep masakan selain roti.,di_luar_konteks,Sintetis_Demo
+"Minta info, bagaimana cara membuat aplikasi kalender?",di_luar_konteks,Sintetis_Demo
+"Permisi, apa resep masakan ayam kecap?",di_luar_konteks,Sintetis_Demo
+Bagaimana cara belajar bahasa Korea boleh?,di_luar_konteks,Sintetis_Demo
+Jelaskan konsep blockchain dan cryptocurrency dong.,di_luar_konteks,Sintetis_Demo
+"Halo, jelaskan konsep blockchain dan cryptocurrency.",di_luar_konteks,Sintetis_Demo
+Bagaimana strategi trading saham tolong.,di_luar_konteks,Sintetis_Demo
+"Permisi, jelaskan konsep blockchain dan cryptocurrency.",di_luar_konteks,Sintetis_Demo
+"Halo, bantu saya memperbaiki laptop yang rusak.",di_luar_konteks,Sintetis_Demo
+Siapa pemenang pemilu di negara lain dong.,di_luar_konteks,Sintetis_Demo
+"Saya mau tanya, jelaskan konsep blockchain dan cryptocurrency.",di_luar_konteks,Sintetis_Demo
+Bagaimana prakiraan cuaca besok?,di_luar_konteks,Sintetis_Demo
+Bagaimana cara membuat aplikasi kalender tolong.,di_luar_konteks,Sintetis_Demo
+"Saya mau tanya, bantu saya memperbaiki laptop yang rusak.",di_luar_konteks,Sintetis_Demo
+"Tolong, buatkan program Python untuk mengurutkan angka.",di_luar_konteks,Sintetis_Demo
+"Tolong, apa hasil pertandingan badminton kemarin?",di_luar_konteks,Sintetis_Demo
+Jelaskan teori relativitas Einstein.,di_luar_konteks,Sintetis_Demo
+Bantu saya memperbaiki laptop yang rusak nih.,di_luar_konteks,Sintetis_Demo
+Buatkan program Python untuk mengurutkan angka dong.,di_luar_konteks,Sintetis_Demo
+"Boleh tanya, jelaskan konsep blockchain dan cryptocurrency.",di_luar_konteks,Sintetis_Demo
+"Minta info, bagaimana prakiraan cuaca besok?",di_luar_konteks,Sintetis_Demo
+"Minta info, bagaimana cara belajar bahasa Korea?",di_luar_konteks,Sintetis_Demo
+Bagaimana cara membuat aplikasi kalender ya.,di_luar_konteks,Sintetis_Demo
+Siapa presiden negara lain?,di_luar_konteks,Sintetis_Demo
+Buatkan program Python untuk mengurutkan angka tolong.,di_luar_konteks,Sintetis_Demo
+Apa resep masakan ayam kecap?,di_luar_konteks,Sintetis_Demo
+Tuliskan puisi tentang hujan.,di_luar_konteks,Sintetis_Demo
+Apa hasil pertandingan badminton kemarin dong.,di_luar_konteks,Sintetis_Demo
+Bagaimana prakiraan cuaca besok ya.,di_luar_konteks,Sintetis_Demo
+"Halo, apa rekomendasi film horor terbaru?",di_luar_konteks,Sintetis_Demo
+Di Baker Old pilihan roti dan isiannya apa aja?,tanya_produk,Sintetis_Holdout
+"Kalau mau lihat katalog produknya, bisa dari mana?",tanya_produk,Sintetis_Holdout
+Aku mau tahu daftar menu yang dijual toko ini.,tanya_produk,Sintetis_Holdout
+Produk apa saja yang tercatat di menu Baker Old?,tanya_produk,Sintetis_Holdout
+Jelaskan perbedaan item roti dan bahan isian yang tercantum.,tanya_produk,Sintetis_Holdout
+Ada deskripsi untuk varian Keju?,tanya_produk,Sintetis_Holdout
+Aku ingin membaca info produk Original.,tanya_produk,Sintetis_Holdout
+Paperbag itu tercatat sebagai item apa di katalog?,tanya_produk,Sintetis_Holdout
+Apa saja nama produk yang tercantum di daftar toko?,tanya_produk,Sintetis_Holdout
+Bisakah kamu memberikan informasi menu yang tersedia?,tanya_produk,Sintetis_Holdout
+Original masih ready buat dibeli sekarang?,cek_ketersediaan,Sintetis_Holdout
+Aku mau cek apakah Keju masih tersisa.,cek_ketersediaan,Sintetis_Holdout
+"Untuk Cokelat, apakah stok hari ini tersedia?",cek_ketersediaan,Sintetis_Holdout
+Masih bisa mendapatkan Cream Vanilla?,cek_ketersediaan,Sintetis_Holdout
+Apakah Paperbag sekarang kosong atau ada?,cek_ketersediaan,Sintetis_Holdout
+"Kalau pesan Cream Coffee, stoknya masih ada?",cek_ketersediaan,Sintetis_Holdout
+Item Pandan masih tersedia di toko?,cek_ketersediaan,Sintetis_Holdout
+Berapa stok terakhir yang tercatat untuk Original?,cek_ketersediaan,Sintetis_Holdout
+Aku ingin memastikan Cokelat belum sold out.,cek_ketersediaan,Sintetis_Holdout
+Tolong periksa ketersediaan item Keju.,cek_ketersediaan,Sintetis_Holdout
+"Aku tidak tahu mau pilih yang mana, bantu pilih dong.",rekomendasi_produk,Sintetis_Holdout
+"Kalau aku mencari pilihan yang cocok untuk camilan, apa sarannya?",rekomendasi_produk,Sintetis_Holdout
+Menu mana yang sebaiknya aku coba lebih dulu?,rekomendasi_produk,Sintetis_Holdout
+Ada pilihan yang bisa disarankan berdasarkan preferensiku?,rekomendasi_produk,Sintetis_Holdout
+Bantu aku menentukan pilihan dari daftar menu.,rekomendasi_produk,Sintetis_Holdout
+"Aku ingin mencoba sesuatu yang berbeda, ada ide?",rekomendasi_produk,Sintetis_Holdout
+"Menurut katalog, apa yang bisa kamu sarankan?",rekomendasi_produk,Sintetis_Holdout
+"Kalau untuk dibawa sebagai bekal, ada saran?",rekomendasi_produk,Sintetis_Holdout
+"Aku suka rasa sederhana, pilihan mana yang cocok?",rekomendasi_produk,Sintetis_Holdout
+Bisa bantu memilih item yang sesuai keinginanku?,rekomendasi_produk,Sintetis_Holdout
+"Kalau sudah menentukan menu, bagaimana lanjut checkout?",pemesanan,Sintetis_Holdout
+Bagaimana tahap membuat pesanan di situs toko?,pemesanan,Sintetis_Holdout
+"Aku mau beli, mulai dari langkah yang mana?",pemesanan,Sintetis_Holdout
+Di website ini alur order-nya bagaimana?,pemesanan,Sintetis_Holdout
+Jelaskan proses dari memilih produk sampai pesanan dibuat.,pemesanan,Sintetis_Holdout
+Bisakah saya memastikan isi keranjang sebelum mengirim pesanan?,pemesanan,Sintetis_Holdout
+Apa langkah berikutnya setelah memasukkan item ke cart?,pemesanan,Sintetis_Holdout
+"Kalau mau order, prosedur yang harus diikuti apa?",pemesanan,Sintetis_Holdout
+Bisakah pandu aku melakukan pembelian di website?,pemesanan,Sintetis_Holdout
+Bagaimana cara menyelesaikan transaksi pemesanan?,pemesanan,Sintetis_Holdout
+Roti yang datang berbeda dengan pilihan saya.,keluhan,Sintetis_Holdout
+Saya ingin komplain karena jumlah pesanannya tidak lengkap.,keluhan,Sintetis_Holdout
+Pesanan saya tidak diproses sebagaimana mestinya.,keluhan,Sintetis_Holdout
+Ada ketidaksesuaian antara order dan barang yang diterima.,keluhan,Sintetis_Holdout
+Saya perlu bantuan karena pesanan mengalami masalah.,keluhan,Sintetis_Holdout
+Kualitas produk yang diterima mengecewakan.,keluhan,Sintetis_Holdout
+Pesanan dibatalkan padahal saya sudah memilih produk.,keluhan,Sintetis_Holdout
+Saya mengalami kendala ketika memesan.,keluhan,Sintetis_Holdout
+Bagaimana menyampaikan masalah kepada pihak toko?,keluhan,Sintetis_Holdout
+Roti yang saya terima tidak dalam kondisi baik.,keluhan,Sintetis_Holdout
+Siapa juara liga sepak bola musim ini?,di_luar_konteks,Sintetis_Holdout
+Bagaimana membuat aplikasi cuaca dengan JavaScript?,di_luar_konteks,Sintetis_Holdout
+Hitung integral dari fungsi x kuadrat.,di_luar_konteks,Sintetis_Holdout
+Berikan rekomendasi saham untuk trading.,di_luar_konteks,Sintetis_Holdout
+Apa berita politik terbaru?,di_luar_konteks,Sintetis_Holdout
+Bagaimana mengatasi laptop yang tidak mau menyala?,di_luar_konteks,Sintetis_Holdout
+Buatkan puisi romantis untuk pasangan saya.,di_luar_konteks,Sintetis_Holdout
+Terjemahkan paragraf bahasa Jepang ini.,di_luar_konteks,Sintetis_Holdout
+Berapa suhu Jakarta siang ini?,di_luar_konteks,Sintetis_Holdout
+Jelaskan cara kerja mesin motor.,di_luar_konteks,Sintetis_Holdout

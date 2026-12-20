@@ -1,0 +1,30 @@
+{
+  "Cokelat New": {
+    "ambang_rendah": 49.0,
+    "target_stok_demo": 65.0
+  },
+  "Cream Coffee New": {
+    "ambang_rendah": 18.0,
+    "target_stok_demo": 44.0
+  },
+  "Cream Pandan New": {
+    "ambang_rendah": 7.0,
+    "target_stok_demo": 15.5
+  },
+  "Cream Vanilla New": {
+    "ambang_rendah": 4.0,
+    "target_stok_demo": 10.0
+  },
+  "Keju New": {
+    "ambang_rendah": 62.400000000000006,
+    "target_stok_demo": 138.0
+  },
+  "Original New": {
+    "ambang_rendah": 641.8,
+    "target_stok_demo": 817.5
+  },
+  "Paperbag Satuan New": {
+    "ambang_rendah": 542.4,
+    "target_stok_demo": 735.0
+  }
+}

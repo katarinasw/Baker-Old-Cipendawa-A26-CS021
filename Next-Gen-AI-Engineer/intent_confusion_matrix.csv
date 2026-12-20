@@ -1,0 +1,7 @@
+,cek_ketersediaan,di_luar_konteks,keluhan,pemesanan,rekomendasi_produk,tanya_produk
+cek_ketersediaan,9,0,0,0,0,1
+di_luar_konteks,0,10,0,0,0,0
+keluhan,0,0,9,1,0,0
+pemesanan,0,0,0,10,0,0
+rekomendasi_produk,0,0,0,0,10,0
+tanya_produk,0,0,0,0,1,9
