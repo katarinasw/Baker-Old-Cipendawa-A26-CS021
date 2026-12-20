@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Cek otomatis keenam endpoint API Baker Old Cipendawa + Gemini.
 #
-# Cara pakai (dari folder proyek, server PHP harus sudah hidup):
+# Cara pakai (dari folder backend/, server PHP harus sudah hidup):
 #   1. Tab terminal A :  /Applications/XAMPP/xamppfiles/bin/php -S localhost:8000
 #   2. Tab terminal B :  bash cek_api.sh                # alamat bawaan http://localhost:8000
 #                        bash cek_api.sh http://localhost:8080   # bila port berbeda
@@ -12,7 +12,7 @@ ROOT="${1:-http://localhost:8000}"
 BASE="$ROOT/api/v1"
 
 if [ ! -f config/config.php ]; then
-  echo "Jalankan skrip ini dari folder proyek (yang berisi folder config/)."; exit 2
+  echo "Jalankan skrip ini dari folder backend/ (yang berisi folder config/)."; exit 2
 fi
 KEY=$(grep "define('API_KEY'" config/config.php | sed "s/.*define('API_KEY', *'//; s/'.*//")
 if [ -z "$KEY" ]; then

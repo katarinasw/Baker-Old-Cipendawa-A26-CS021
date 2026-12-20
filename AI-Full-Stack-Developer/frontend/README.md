@@ -11,8 +11,8 @@ cp .env.example .env     # sesuaikan VITE_API_BASE dan VITE_SITE_URL
 npm run dev              # buka http://localhost:5173
 npm run build            # hasil di folder dist/ (bisa diunggah ke hosting statis)
 ```
-Syarat: Node.js 18 atau lebih baru, dan aplikasi PHP sudah jalan (lihat README utama).
-Di `config/config.php` aplikasi PHP, atur `CORS_ORIGIN` ke alamat front-end (misal `http://localhost:5173`) atau biarkan `'*'`.
+Syarat: Node.js 18 atau lebih baru, dan aplikasi PHP sudah jalan (lihat [`../backend/README.md`](../backend/README.md)).
+Di `backend/config/config.php` aplikasi PHP, atur `CORS_ORIGIN` ke alamat front-end (misal `http://localhost:5173`) atau biarkan `'*'`.
 
 ## Isi
 | File | Fungsi |

@@ -2,7 +2,7 @@
 /**
  * Router untuk server bawaan PHP (php -S). Tidak dipakai di Apache/XAMPP.
  *
- * Jalankan dari folder proyek:
+ * Jalankan dari folder backend/:
  *     php -S 127.0.0.1:8080 router.php
  *
  * Fungsinya: file yang ada dilayani seperti biasa, alamat /api/v1/... diarahkan

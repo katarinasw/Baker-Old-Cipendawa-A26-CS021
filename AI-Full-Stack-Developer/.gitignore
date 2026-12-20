@@ -1,7 +1,18 @@
 .DS_Store
 *.bak
-.env
-frontend/.env
-logs/*.log
+
+# Backend (PHP)
+backend/.env
+backend/logs/*.log
 # Konfigurasi lokal berisi kredensial; jangan commit.
-config/config.php
+backend/config/config.php
+
+# Frontend (Vite)
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+
+# Streamlit / Python
+__pycache__/
+*.pyc
+.venv/
