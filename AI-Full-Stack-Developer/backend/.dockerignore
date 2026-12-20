@@ -1,7 +1,8 @@
 .env*
 config/config.php
 logs
-database
+database/*
+!database/railway-init.sql
 *.md
 *.sh
 Dockerfile
